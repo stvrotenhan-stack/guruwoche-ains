@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GuRu-Woche Interaktiv · AINS Fortbildung</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Interaktive Lern-Web-App zur Notfallguru-Woche für Ärzt:innen und Pflegefachkräfte in Notaufnahme, Intensivstation und Präklinik (AINS)." />
+  <meta name="theme-color" content="#0284c7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="GuRu-Woche" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar no-print">
+      <div class="topbar-inner">
+        <button class="brand-btn" data-nav="week" title="Zur aktuellen Ausgabe">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>GuRu-Woche</strong>
+            <span>AINS Interaktiv</span>
+          </span>
+        </button>
+
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <button class="nav-pill active" data-nav="week">
+            <span class="nav-icon" data-icon="zap"></span>
+            <span>Wochen-Briefing</span>
+          </button>
+          <button class="nav-pill" data-nav="flashcards">
+            <span class="nav-icon" data-icon="layers"></span>
+            <span>Kitteltaschen-Stapel</span>
+            <span id="nav-due-badge" class="nav-badge hidden">0</span>
+          </button>
+          <button class="nav-pill" data-nav="archive">
+            <span class="nav-icon" data-icon="archive"></span>
+            <span>Archiv &amp; Suche</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button id="install-app-btn" class="btn btn-primary btn-sm hidden" title="Als Android-App auf dem Startbildschirm installieren">
+            <span>App installieren</span>
+          </button>
+          <button id="theme-toggle" class="icon-btn" title="Nachtdienst-Modus umschalten" aria-label="Nachtdienst-Modus umschalten">
+            <span id="theme-icon"></span>
+            <span class="btn-label-desktop" id="theme-label">Nachtdienst</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Content -->
+    <main id="main-content" class="main-content" aria-live="polite">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Lade klinische Wochen-Daten...</p>
+      </div>
+    </main>
+
+    <!-- Print-Only Handout Container (automatically populated for 1-Click PDF/Print) -->
+    <section id="print-handout" class="print-only"></section>
+
+    <!-- Footer -->
+    <footer class="app-footer no-print">
+      <div class="footer-inner">
+        <p>
+          <strong>GuRu-Woche Interaktiv</strong> · Private Fortbildungs-App für Notaufnahme, Intensivstation &amp; Präklinik (AINS).
+        </p>
+        <p class="footer-note">
+          Kein Ersatz für lokale SOPs, klinische Beurteilung oder Original-Leitlinien. Alle Quellen sind transparent verlinkt und nach Auslesetiefe gekennzeichnet.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

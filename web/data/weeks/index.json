@@ -1,0 +1,66 @@
+{
+  "latest_week_id": "2026-12-13",
+  "weeks": [
+    {
+      "week_id": "2026-12-13",
+      "display_date": "13. Dezember 2026",
+      "title": "GuruWoche vom 13.12.2026",
+      "executive_brief": "Harte Entscheidungsdaten zum Trauma-Arrest und Notfall-Thorakotomie (601 Fälle London's Air Ambulance), das neue DIVI-zertifizierte interprofessionelle Schockraumkonzept SMINT, das komplette Sepsis-Kapitel (1h/3h-Regel & LUCCAASS+), die Entzauberung des Radialispuls-Mythos sowie zwei brandneue AWMF-Leitlinien (parenterale Antibiotika 082-006 & zervikale Dissektionen 030-005).",
+      "deep_dive_count": 5,
+      "ticker_count": 2,
+      "total_minutes": 16,
+      "specialties": [
+        "Atemweg & Beatmung",
+        "Didaktik & Fortbildung",
+        "Intensivstation",
+        "Kardiologie",
+        "Neurologie & Infektiologie",
+        "Präklinik",
+        "Psychosozial & Team",
+        "Schockraum",
+        "Trauma"
+      ],
+      "file": "2026-12-13.json"
+    },
+    {
+      "week_id": "2026-10-11",
+      "display_date": "11. Oktober 2026",
+      "title": "GuruWoche vom 11.10.2026",
+      "executive_brief": "Fünf evidenzstarke Paradigmenwechsel für Schockraum & ITS: frühe periphere Vasopressoren bei hypotonen Kindern, ernüchternde DGU-Registerdaten zur Routine-HWS-Immobilisation (n = 31.055), die neue IPD-Meta-Analyse zu IV vs. IO beim Herzstillstand (n = 7.561), die DeGPT-S2k-Leitlinie zur akuten psychosozialen Belastung sowie Notfallmedizin bei zivilen Unruhen.",
+      "deep_dive_count": 6,
+      "ticker_count": 3,
+      "total_minutes": 16,
+      "specialties": [
+        "Atemweg & Beatmung",
+        "Didaktik & Fortbildung",
+        "Intensivstation",
+        "Kardiologie",
+        "Präklinik",
+        "Psychosozial & Team",
+        "Pädiatrie",
+        "Schockraum",
+        "Trauma"
+      ],
+      "file": "2026-10-11.json"
+    },
+    {
+      "week_id": "2026-10-04",
+      "display_date": "04. Oktober 2026",
+      "title": "GuruWoche vom 04.10.2026",
+      "executive_brief": "Archiv-Ausgabe mit Schockraum-Klassikern: Konventionelle Reanimation vor ECPR maximal ausreizen (Pre-Charging, Pad-Position, Vector Change & DSED), der komplette Notfallguru-Algorithmus für Tracheostoma-Notfälle sowie wichtige Evidenz zum physiologisch schwierigen Atemweg (Pin-Up Docs / PREOXI).",
+      "deep_dive_count": 3,
+      "ticker_count": 4,
+      "total_minutes": 12,
+      "specialties": [
+        "Atemweg & Beatmung",
+        "Didaktik & Fortbildung",
+        "Intensivstation",
+        "Kardiologie",
+        "Neurologie & Infektiologie",
+        "Präklinik",
+        "Schockraum"
+      ],
+      "file": "2026-10-04.json"
+    }
+  ]
+}

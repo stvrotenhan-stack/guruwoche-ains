@@ -1,0 +1,629 @@
+{
+  "week_id": "2026-12-13",
+  "display_date": "13. Dezember 2026",
+  "title": "GuruWoche vom 13.12.2026",
+  "guruwoche_url": "https://www.notfallguru.de/blog/guruwoche-2026-12-13",
+  "generated_at": "2026-12-15T09:46:00",
+  "executive_brief": "Harte Entscheidungsdaten zum Trauma-Arrest und Notfall-Thorakotomie (601 Fälle London's Air Ambulance), das neue DIVI-zertifizierte interprofessionelle Schockraumkonzept SMINT, das komplette Sepsis-Kapitel (1h/3h-Regel & LUCCAASS+), die Entzauberung des Radialispuls-Mythos sowie zwei brandneue AWMF-Leitlinien (parenterale Antibiotika 082-006 & zervikale Dissektionen 030-005).",
+  "audio_url": null,
+  "topics": [
+    {
+      "id": "2026-12-13-trauma-arrest-thoracotomy",
+      "order": 1,
+      "kind": "deep_dive",
+      "title": "Traumatic Cardiac Arrest: Wann öffnen wir den Thorax?",
+      "subtitle": "601 präklinische Thorakotomien (London's Air Ambulance), Wundlokalisation & EKG als physiologische Uhr",
+      "estimated_minutes": 3,
+      "specialties": ["Trauma", "Schockraum", "Präklinik"],
+      "why_curated": "Im traumatischen Kreislaufstillstand entscheiden Minuten über Leben oder Tod – die neuen Londoner Daten (JAMA Surgery & Critical Care 2025) zeigen erstmals datenbasiert, wie Verletzungsort und EKG-Rhythmus die Thorakotomie-Entscheidung schärfen.",
+      "core_summary": "Im St.-Emlyn's-Podcast (Ep 298) diskutiert Laura Kocierz (London's Air Ambulance) ihre großen Kohortendaten aus 601 präklinischen Resuscitative Thoracotomies (1999–2019). Das Überleben hing drastisch von der Ursache ab: 21 % bei isolierter Herztamponade (n = 105), nur 1,9 % bei Exsanguination (n = 418) und 0 % bei kombinierter Tamponade + Exsanguination (n = 72). Stichverletzungen in der anterioren Cardiac Box oder im Epigastrium führten in fast der Hälfte der Fälle zu isolierter Tamponade (bei Schussverletzungen nur ~25 %, bei stumpfem Trauma selten). Da fremdanamnestische Arrest-Zeiten oft ungenau sind, hilft das Prinzip „Physiology doesn't lie“: Organisierter Sinusrhythmus dominiert < 1 Min., Sinusbradykardie bei 2–5 Min., breite agonale Komplexe bei 6–10 Min. und Asystolie > 10 Min. Bei wahrscheinlicher Tamponade und noch organisiertem Rhythmus kann eine Thorakotomie selbst bei angeblich > 15 Min. Arrestzeit sinnvoll bleiben – während bei primärer Verblutung Blutprodukte, Blutungskontrolle und sofortiger Transport Priorität haben.",
+      "key_numbers": [
+        "London's Air Ambulance (JAMA Surgery 2025, n = 601 präklinische Thorakotomien): 30 Überlebende bis Entlassung",
+        "Überleben nach Ursache: Isolierte Tamponade 21 % (n = 105) | Exsanguination 1,9 % (n = 418) | Kombiniert 0 % (n = 72)",
+        "Überlebensgrenzen in der Kohorte: Keine Überlebenden > 15 Min. Arrest bei isolierter Tamponade bzw. > 5 Min. bei Exsanguination",
+        "ERC 2025 „4 Es“ für Resuscitative Thoracotomy: Elapsed time (< 15 Min.), Expertise, Equipment, Environment"
+      ],
+      "red_flags": [
+        "Ein organisierter Monitor-Rhythmus bedeutet beim Schwerverletzten NICHT automatisch einen effektiven Kreislauf – bewusstlos, kaum atmend, kein zentraler Puls = Trauma-Arrest!",
+        "Eine Wunde außerhalb der Cardiac Box/Epigastrium schließt eine Tamponade nicht sicher aus – immer aktiv per POCUS danach suchen.",
+        "Das Londoner Framework stammt aus einem urbanen, messerstich-dominierten System mit Blutprodukten – Übertragung auf stumpfes Trauma oder andere Systeme erfordert lokale SOP-Einordnung."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Volltext ausgewertet",
+        "source_type": "FOAMed Podcast-Begleitartikel & Studienanalyse",
+        "authors": "St. Emlyn's / Laura Kocierz (London's Air Ambulance; Perkins et al. JAMA Surg 2025; ter Avest et al. Crit Care 2025)",
+        "journal_or_platform": "St. Emlyn's Blog (Ep 298)",
+        "published_date": "Dezember 2026",
+        "url": "https://www.stemlynsblog.org/traumatic-cardiac-arrest-resuscitative-thoracotomy/",
+        "audit_note": "Vollständiger Begleitartikel (10.132 Zeichen) inkl. exakter Kohortenzahlen (n = 601), EKG-Zeitverlauf und ERC-2025-Einordnung ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Präklinik / Schockraum · Penetrierendes Thoraxtrauma",
+        "scenario": "Ein 29-Jähriger nach Messerstich direkt in die anteriore Cardiac Box ist bewusstlos, schnappt und hat keinen tastbaren zentralen Puls. Ein Ersthelfer ruft: „Der ist bestimmt schon 20 Minuten weg!“ Auf dem Monitor zeigt sich jedoch noch ein schmaler, organisierter Sinusrhythmus (PEA).",
+        "question": "Wie ordnet das Londoner Framework (Laura Kocierz / Critical Care 2025) diese Konstellation ein?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sofortige Beendigung aller Maßnahmen, weil die fremdanamnestische Zeit die 15-Minuten-Grenze überschreitet",
+            "is_correct": false,
+            "feedback": "Vorsicht! Zeugen-Zeitangaben sind im Stress oft unpräzise. „Physiology doesn't lie“: Ein organisierter Rhythmus spricht stark dafür, dass der komplette Kreislaufstillstand deutlich kürzer zurückliegt als 20 Minuten."
+          },
+          {
+            "id": "b",
+            "label": "Hohe Wahrscheinlichkeit für isolierte Tamponade bei noch erhaltener elektrischer Physiologie → sofortige Thorakotomie (bei erfüllten 4 Es) erwägen",
+            "is_correct": true,
+            "feedback": "Richtig! Bei Messerstich in der Cardiac Box (fast 50 % isolierte Tamponade, 21 % Überleben!) und noch organisiertem Rhythmus schlägt das Londoner Framework die sofortige Thorakotomie vor, da der echte Stillstand vermutlich kurz zurückliegt."
+          },
+          {
+            "id": "c",
+            "label": "Da ein organisierter Sinusrhythmus am Monitor sichtbar ist, liegt noch kein Trauma-Arrest vor – abwarten bis Asystolie eintritt",
+            "is_correct": false,
+            "feedback": "Gefährliche Falle! Ein Schwerverletzter ohne Bewusstsein, Atmung und zentralen Puls befindet sich bereits im (Peri-)Arrest – Warten auf eine „typische“ Arrest-EKG-Kurve kostet wertvolle Überlebenschancen."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Organisiertes EKG = noch kein Kreislaufstillstand“",
+          "old_dogma": "Solange am Monitor noch ein regulärer Sinusrhythmus zu sehen ist, warten wir mit dem Trauma-Arrest-Algorithmus ab.",
+          "new_evidence": "Ein organisierter Monitorrhythmus beweist bei Schwerverletzten keine Perfusion. Der Trauma-Arrest-Algorithmus (RCUK 2025) greift bereits im Peri-Arrest!",
+          "evidence_detail": "Organisierter Sinusrhythmus dominiert gerade in der ersten Minute nach Eintritt des Stillstands – genau das optimale Zeitfenster."
+        },
+        {
+          "title": "„Die 15-Minuten-Angabe von Zeugen ist in Stein gemeißelt“",
+          "old_dogma": "Sobald jemand > 15 Minuten Arrestzeit meldet, ist eine Resuscitative Thoracotomy pauschal sinnlos.",
+          "new_evidence": "„Physiology doesn't lie“: Der aktuelle EKG-Rhythmus hilft bei unklarer Übergabezeit, die tatsächliche Stillstandsdauer einzuschätzen.",
+          "evidence_detail": "Organisierter Rhythmus bei wahrscheinlicher Tamponade rechtfertigt im Londoner Protokoll trotz unklarer/langer Fremdanamnese die Thorakotomie."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "selector",
+        "title": "Physiologie- & Rhythmus-Navigator beim Trauma-Arrest",
+        "subtitle": "Typische EKG-Progression & strategische Priorität nach London's Air Ambulance (ter Avest/Kocierz 2025)",
+        "selector_options": [
+          {
+            "id": "rhythm-sinus",
+            "label": "Organisierter Sinusrhythmus",
+            "badge": "Typisch < 1 Min.",
+            "sublabel": "Frühphase / Peri-Arrest",
+            "explanation": "Dominiert in der ersten Minute nach Kreislaufverlust und korreliert mit der besten Überlebenswahrscheinlichkeit – besonders bei isolierter Herztamponade.",
+            "caution": "Nicht durch das „hübsche“ Monitorbild in falscher Sicherheit wiegen lassen: ohne zentralen Puls sofort nach Trauma-Arrest-Algorithmus handeln!"
+          },
+          {
+            "id": "rhythm-brady",
+            "label": "Sinusbradykardie",
+            "badge": "Typisch 2–5 Min.",
+            "sublabel": "Zunehmende Hypoxie / Low-Flow",
+            "explanation": "Häufigster Rhythmus etwa 2–5 Minuten nach Stillstand. Bei Verdacht auf Tamponade liegt der Patient noch im günstigsten Zeitfenster.",
+            "caution": "Bei wahrscheinlicher Exsanguination (z. B. abdominelles Trauma) sind die Überlebenschancen nach > 5 Min. bereits extrem gering → Fokus auf Blut & Blutungskontrolle!"
+          },
+          {
+            "id": "rhythm-agonal",
+            "label": "Breite agonale Komplexe",
+            "badge": "Typisch 6–10 Min.",
+            "sublabel": "Fortgeschrittene myokardiale Ischämie",
+            "explanation": "Dominieren zwischen 6 und 10 Minuten nach Arrest. Bei dokumentierter Arrestzeit < 15 Min. und wahrscheinlicher Tamponade noch Option innerhalb der ERC-Grenze.",
+            "caution": "Strenge Prüfung der 4 Es (Elapsed time, Expertise, Equipment, Environment) und sofortige Klärung reversibler Ursachen (Spannungspneumothorax!)."
+          },
+          {
+            "id": "rhythm-asystole",
+            "label": "Asystolie",
+            "badge": "Typisch > 10 Min.",
+            "sublabel": "Spätphase",
+            "explanation": "Wird jenseits von 10 Minuten zum häufigsten Rhythmus. Bei gesichertem Stillstand < 15 Min. und klarer Tamponade Einzelfallentscheidung, sonst sehr ungünstige Prognose.",
+            "caution": "Bei Exsanguination und Asystolie bringt eine ungezielte Thorakotomie kaum noch Aussicht auf Überleben."
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Reversible Ursachen beim Trauma-Arrest (Blutung/Hypovolämie, Hypoxie, Spannungspneumothorax, Tamponade) simultan statt sequenziell abarbeiten.",
+          "Verletzungsmechanismus (Messer vs. Schuss vs. stumpf), Wundlokalisation (Cardiac Box/Epigastrium), POCUS und EKG-Rhythmus gemeinsam für die Entscheidung „Thorakotomie vs. Blut/Transfer“ heranziehen."
+        ],
+        "nursing": [
+          "Bei Voranmeldung eines penetrierenden Thorax-/Epigastrium-Traumas sofort Blutprodukte/Massivtransfusion, Thoraxentlastungs- und ggf. Thorakotomie-Set sowie Ultraschall im Schockraum vorhalten.",
+          "Beim Eintreffen sofort klären: Besteht ein zentraler Puls trotz organisiertem EKG-Bild? Zeitstempel des beobachteten Kreislaufverlusts exakt dokumentieren."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1213-1",
+          "front": "Wie hoch war das Überleben in der Londoner Kohorte (n = 601 präklinische Thorakotomien) bei isolierter Tamponade vs. Exsanguination?",
+          "back": "Isolierte Herztamponade: 21 % (n = 105) | Exsanguination: 1,9 % (n = 418) | Kombiniert: 0 % (n = 72).",
+          "tag": "Trauma · Thorakotomie"
+        },
+        {
+          "id": "fc-1213-2",
+          "front": "Wie lautet die typische zeitliche EKG-Abfolge beim Trauma-Arrest laut London's Air Ambulance?",
+          "back": "< 1 Min.: organisierter Sinusrhythmus → 2–5 Min.: Sinusbradykardie → 6–10 Min.: breite agonale Komplexe → > 10 Min.: Asystolie („Physiology doesn't lie“).",
+          "tag": "Trauma · EKG-Zeitfenster"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-smint-schockraum",
+      "order": 2,
+      "kind": "deep_dive",
+      "title": "SMINT: Ganzheitliches interprofessionelles Schockraumkonzept",
+      "subtitle": "Ein universeller Algorithmus für „Alle und Alles“ – inkl. standardisiertem Voranmelde-Protokoll",
+      "estimated_minutes": 3,
+      "specialties": ["Schockraum", "Didaktik & Fortbildung", "Psychosozial & Team"],
+      "why_curated": "Bisherige Kurse trennen künstlich zwischen Trauma (ATLS/ETC) und konservativ (ACiLS) sowie zwischen Ärzt:innen und Pflege (ATC/TNCC). SMINT bildet erstmals die echte, synchrone Realität deutscher Notaufnahmen ab und ist seit 2025 DIVI-zertifiziert.",
+      "core_summary": "Das Berliner interprofessionelle Team (Lindner et al., Notfall + Rettungsmedizin 2026) stellt SMINT („Schockraum-Management in Interprofessionellen Notfall-Teams“) vor. Das DIVI-zertifizierte Blended-Learning-Format (11 E-Learning-Module à ~16 h + 2,5 Präsenztage mit 8 Simulationen inkl. Professionswechsel) richtet sich ausdrücklich an gemischte Tandems aus Ärzt:innen, Pflegefachkräften, NotSan und ATA. Statt Trauma und Innere zu trennen, nutzt SMINT für alle erwachsenen Schockraumpatienten eine einheitliche ABCDE-Struktur mit vorangestelltem WASB-Check, „check x“ unter C (Prüfung präklinischer Blutungsstillung wie Tourniquets) und fest definierten pflegerischen Routine-Arbeitsschritten. Herzstück für den Alltag ist das SMINT-Abfrageprotokoll für telefonische Rettungsdienst-Voranmeldungen: Es zwingt zu messbaren Vitalwerten (inkl. laufender O2-/Katecholamintherapie) statt vagem „stabil“ – und fragt gezielt nach Gewalt an der Einsatzstelle zum Schutz des Teams.",
+      "key_numbers": [
+        "DIVI-zertifiziert seit 2025; bisher 6 Kurse in Berlin mit n = 127 Teilnehmenden (89 Ärzt:innen, 38 Pflege), Rücklauf 89 % (n = 113)",
+        "Format: 11 E-Learning-Module (~16 h) + 2,5 Präsenztage mit 8 Simulationen in 6er-Gruppen inkl. Professionswechsel",
+        "Nach Evaluation optimiert: Simulationsanteil fast verdoppelt (16 % → 31 %), Vorträge reduziert (38 % → 23 %), Kleingruppen stabil (46 %)",
+        "Aktuelle Limitationen: Fokus auf Erwachsene (Schwangere/Kinder noch nicht abgebildet), noch keine Patienten-Outcome-Daten"
+      ],
+      "red_flags": [
+        "Vage Voranmeldungen wie „Patient ist stabil“ führen zu gefährlicher Untertriage – immer nach konkreten Messwerten UND Maßnahmen fragen, die diese Werte erst aufrechterhalten (z. B. laufendes Noradrenalin, 15 l O2)!",
+        "Gewalt an der Einsatzstelle bereits bei der telefonischen Anmeldung abfragen, um rechtzeitig Sicherheitsmaßnahmen/Sicherheitsdienst zu aktivieren.",
+        "Das SMINT-Abfrageprotokoll dient der Alarmierungs-Entscheidung & Vorbereitung – es ersetzt NICHT die spätere strukturierte Schockraum-Übergabe!"
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Open-Access Volltext ausgewertet",
+        "source_type": "Konzept- & Evaluationspapier",
+        "authors": "T. Lindner, S. Wenske, F. Bangert, M. Giesecke, J. Kuhle, Z. Netou-Kandylidou, V. Rempe, C. Siebenäuger",
+        "journal_or_platform": "Notfall + Rettungsmedizin (Springer)",
+        "published_date": "2026",
+        "doi": "10.1007/s10049-026-01832-4",
+        "url": "https://link.springer.com/article/10.1007/s10049-026-01832-4",
+        "audit_note": "Volltext (24.000 Zeichen) inkl. Kursstruktur, Teilnehmerzahlen, Abfrageprotokoll, Algorithmus-Besonderheiten und Limitationen vollständig ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "ZNA-Leitstand · Telefonische Rettungsdienst-Voranmeldung",
+        "scenario": "Der Rettungsdienst meldet telefonisch eine 58-jährige Patientin an: „Auf dem Küchenboden liegend aufgefunden, GCS 6, keine klaren Hinweise auf Trauma, aber kreislaufstabil.“ Du musst entscheiden, ob ein Schockraum ausgelöst und wie vorbereitet wird.",
+        "question": "Welche Nachfrage entspricht exakt der Philosophie des SMINT-Abfrageprotokolls?",
+        "options": [
+          {
+            "id": "a",
+            "label": "„Klingt nach konservativem Fall – wir nehmen sie ohne Schockraum auf einen normalen Überwachungsplatz.“",
+            "is_correct": false,
+            "feedback": "Untertriage-Risiko! GCS 6 erfordert Schockraum-Bereitschaft, und bei „auf dem Boden gefunden“ ist ein verdecktes Trauma (Sturz/SHT) nicht ausgeschlossen – genau deshalb vereint SMINT beide Welten."
+          },
+          {
+            "id": "b",
+            "label": "Konkrete Vitalparameter (RR, HF, SpO2, AF, BZ, Temp), bereits laufende Maßnahmen (O2-Menge, Atemweg, Katecholamine) sowie Hinweise auf Gewalt/Gefahren abfragen und interprofessionellen Schockraum auslösen",
+            "is_correct": true,
+            "feedback": "Exakt! Das SMINT-Abfrageprotokoll ersetzt subjektive Aussagen („stabil“) durch messbare Werte + laufende Interventionen und schützt das Team zusätzlich durch die explizite Gewalt-Abfrage."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Trauma und Innere brauchen getrennte Kurse & getrennte Berufsgruppen“",
+          "old_dogma": "Ärzt:innen besuchen ATLS/ACiLS, Pflegekräfte separat ATC/TNCC – je nach Fachrichtung mit redundanten Inhalten.",
+          "new_evidence": "„Work together, train together“: SMINT trainiert Ärzt:innen, Pflege, NotSan und ATA gemeinsam in Tandems nach EINEM universellen ABCDE-Algorithmus für alle erwachsenen Schockraumpatienten.",
+          "evidence_detail": "Inklusive Professionswechsel in den 8 Simulationen, um gegenseitige Abläufe und Engpässe wirklich zu verstehen."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "checklist",
+        "title": "SMINT-Checkliste: Telefonische Voranmeldung & Schockraum-Start",
+        "subtitle": "Kernbausteine des SMINT-Abfrageprotokolls & Schockraum-Algorithmus",
+        "checklist_steps": [
+          {
+            "id": "sm-1",
+            "title": "Messbare Vitalwerte statt „stabil“ erfragen",
+            "detail": "Konkrete Werte (AF, SpO2, HF, RR, GCS/WASB, Temp, BZ) + präklinische Maßnahmen, die diese beeinflussen (z. B. O2-Fluss, laufende Katecholamine).",
+            "critical": true
+          },
+          {
+            "id": "sm-2",
+            "title": "Gewalt- & Sicherheitsabfrage an der Einsatzstelle",
+            "detail": "Explizit nach Gewaltpotenzial fragen → ggf. Sicherheitsdienst / Polizei rechtzeitig zur ZNA hinzuziehen.",
+            "critical": true
+          },
+          {
+            "id": "sm-3",
+            "title": "Interprofessionelles Briefing & Rollenverteilung",
+            "detail": "Vor Eintreffen klares Team-Briefing inkl. fest zugeordneter pflegerischer Routine-Arbeitsschritte im Primary & Secondary Survey.",
+            "critical": false
+          },
+          {
+            "id": "sm-4",
+            "title": "Primary Survey: WASB → ABCDE + „check x“ unter C",
+            "detail": "Kurzer Wachheits-Check (WASB), strukturiertes ABCDE und Kontrolle präklinischer Blutungsstillung (Tourniquet, Druckverband, Beckengurt) beim Umlagern.",
+            "critical": true
+          },
+          {
+            "id": "sm-5",
+            "title": "Team-Time-out, Secondary Survey & Debriefing",
+            "detail": "Gemeinsame Zwischenbilanz für Diagnostik/Prioritäten und kurzes strukturiertes Team-Debriefing nach der Akutphase.",
+            "critical": false
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Bei unklarer Voranmeldung (z. B. „GCS 6 auf Küchenboden“) nicht vorschnell in „rein konservativ“ vs. „rein Trauma“ einsortieren – universellen ABCDE-Schockraum fahren.",
+          "Interprofessionelle Tandem-Fortbildungen für rotierende Assistenzärzt:innen und Stamm-Pflege aktiv fördern."
+        ],
+        "nursing": [
+          "Am Anmeldetelefon konsequent nach konkreten Zahlen + laufenden Interventionen (O2, Perfusor) und nach Gewaltpotenzial fragen.",
+          "Klare pflegerische Routine-Arbeitsschritte im Primary Survey (Monitoring, Zugänge, BGA/Labor, Wärmeerhalt) standardisiert im Team abstimmen."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1213-3",
+          "front": "Welche zwei wichtigen Punkte fragt das SMINT-Abfrageprotokoll bei der telefonischen Voranmeldung gezielt ab, die oft vergessen werden?",
+          "back": "1. Präklinische Maßnahmen, die „stabile“ Vitalwerte erst erzeugen (z. B. O2-Menge, Katecholamine) und 2. eventuelle Gewalt an der Einsatzstelle (präventiver Eigenschutz/Sicherheitsdienst).",
+          "tag": "Schockraum · SMINT"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-sepsis-notfallguru",
+      "order": 3,
+      "kind": "deep_dive",
+      "title": "Notfallguru-Kapitel der Woche: Sepsis & Septischer Schock",
+      "subtitle": "1h- vs. 3h-Antibiose-Regel, Noradrenalin-Start, Scores (NEWS2/qSOFA) & Fokus-Suche LUCCAASS+",
+      "estimated_minutes": 3,
+      "specialties": ["Intensivstation", "Schockraum", "Neurologie & Infektiologie", "Präklinik"],
+      "why_curated": "Sepsis präsentiert sich chamäleonartig und wird immer noch zu oft zu spät erkannt – das Notfallguru-Kapitel bündelt die S3-Leitlinie Sepsis (2025), konkrete Perfusor-Starts und die komplette empirische Antibiotika-Tabelle.",
+      "core_summary": "Notfallguru fasst die akute Sepsis-Versorgung prägnant zusammen: „Hit hard and early“ – Blutkulturen & Antibiose, Kreislaufstabilisierung und rasche Fokussuche/-sanierung. Entscheidend ist die zeitliche Differenzierung: Bei septischem Schock (MAP < 65 mmHg trotz Volumen + Laktat > 2 mmol/l) muss die i.v.-Breitbandantibiose raschestmöglich (< 60 Min.) laufen; bei V. a. Sepsis OHNE Schockzeichen erfolgen erst gezielte Differenzialdiagnostik & Fokussuche und bei fortbestehendem Verdacht die Antibiose binnen 3 Stunden (180 Min.). Bei Hypotonie: 20–30 ml/kg VEL über 3 h (nach Volumenreagibilität/PLR/VCI anpassen) und frühzeitig Noradrenalin-Perfusor (initial auch peripher, z. B. 1 mg/50 ml, Start 20 ml/h; ggf. Push-Dose 10–20 µg i.v.), bei Refraktärität (> 0,25–0,5 µg/kg/min) zusätzlich Vasopressin erwägen. Zur strukturierten Fokussuche dient das Akronym LUCCAASS+.",
+      "key_numbers": [
+        "Zeitfenster Antibiose: Septischer Schock < 60 Min. | V. a. Sepsis ohne Schock: Diagnostik, dann binnen 180 Min. (3 h)",
+        "Kreislauf: Ziel-MAP 65–70 mmHg; 20–30 ml/kg VEL in ersten 3 h; Noradrenalin früh (1 mg/50 ml, Start 20 ml/h; Push-Dose 10–20 µg i.v.)",
+        "Refraktärer Schock (Noradrenalin > 0,25–0,5 µg/kg/min): Zusätzlich Vasopressin erwägen",
+        "Screening-Scores: NEWS2 ≥ 4 (beste Balance Sensitivität/Spezifität) | qSOFA ≥ 2 (einfach, hohe Spezifität, aber geringe Sensitivität)"
+      ],
+      "red_flags": [
+        "Immunsupprimierte (Neutropenie nach Chemo) und Z. n. Splenektomie (OPSI): Bereits subfebrile Temperaturen oder reduzierter AZ gelten als potenzielles Sepsis-Symptom!",
+        "Beginnende Marmorierung („Mottling“) fällt meist zuerst an den KNIEN auf – immer Knie aktiv inspizieren!",
+        "Bei Hyponatriämie/Hypoglykämie Differenzialdiagnosen mitdenken: Addison-Krise und dekompensierte Hypothyreose.",
+        "Transthorakales Echo (TTE) schließt eine Endokarditis NICHT aus; bei nekrotisierender Fasziitis immer sofort chirurgisch sanieren – niemals „nur“ Antibiose!"
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Notfallguru-Kapitel & Tabellen ausgewertet",
+        "source_type": "Klinisches Nachschlagewerk (Notfallguru · S3 Sepsis 2025)",
+        "authors": "Notfallguru Redaktion",
+        "journal_or_platform": "Notfallguru.de",
+        "published_date": "2026",
+        "url": "https://www.notfallguru.de/leitsymptome/allgemeines/sepsis",
+        "audit_note": "Volltext (12.705 Zeichen) inkl. LUCCAASS+-Fokustabelle und vollständiger empirischer Antibiotika-Dosierungstabelle direkt ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Notaufnahme · Triage / Überwachung",
+        "scenario": "Ein 71-jähriger Patient nach Chemotherapie (Neutropenie möglich) stellt sich mit reduziertem Allgemeinzustand, Temperatur 37,8 °C, Atemfrequenz 24/min, RR 84/48 mmHg (MAP 60) und Laktat 3,6 mmol/l vor. An den Knien zeigt sich eine beginnende Marmorierung.",
+        "question": "Welche Zeitvorgabe und Erstmaßnahme gilt hier laut Notfallguru-Sepsis-Kapitel?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Kein hohes Fieber (> 38,5 °C), daher zunächst in Ruhe CT und Urinbefund abwarten – Antibiose innerhalb von 3 Stunden reicht aus",
+            "is_correct": false,
+            "feedback": "Lebensgefährliche Fehleinschätzung! Bei Neutropenie sind subfebrile Temperaturen bereits Warnsignal, und bei MAP < 65 + Laktat > 2 + Marmorierung liegt ein septischer Schock vor → 60-Minuten-Fenster!"
+          },
+          {
+            "id": "b",
+            "label": "Blutkulturen abnehmen, sofort (< 60 Min.) i.v.-Breitbandantibiose starten, balancierte Volumengabe beginnen und frühzeitig Noradrenalin (initial auch peripher) zur MAP-Stabilisierung ≥ 65 mmHg ansetzen",
+            "is_correct": true,
+            "feedback": "Richtig! Septischer Schock = „Hit hard and early“ (< 60 Min.). Blutkulturen möglichst vor Antibiose (ohne diese zu verzögern), Volumen nach Reagibilität + früher Noradrenalin-Start (ggf. Push-Dose 10–20 µg)."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Immer 1-Stunden-Antibiose bei jedem Sepsis-Verdacht“",
+          "old_dogma": "Jeder Patient mit möglichem Infekt und erhöhten Entzündungswerten muss blind innerhalb von 60 Minuten ein Breitbandantibiotikum erhalten.",
+          "new_evidence": "Differenziertes Zeitfenster: < 60 Min. bei septischem Schock – aber bis zu 3 Stunden (180 Min.) für gezielte Differenzialdiagnostik & Fokussuche bei V. a. Sepsis OHNE Schock!",
+          "evidence_detail": "Verhindert unnötige Breitbandtherapie bei Sepsis-Mimics (z. B. Addison-Krise), ohne schockige Patienten zu verzögern."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "selector",
+        "title": "Empirische Initial-Antibiose & Fokus-Wähler (Notfallguru)",
+        "subtitle": "Wähle den vermuteten Sepsis-Fokus (LUCCAASS+) für First-Line-Schema & Praxishinweis",
+        "selector_options": [
+          {
+            "id": "sep-unknown",
+            "label": "Unklare Sepsis (immunkompetent)",
+            "badge": "Pip/Taz 4,5 g / 6 h",
+            "sublabel": "LUCCAASS+ Fokussuche parallel",
+            "explanation": "Piperacillin/Tazobactam 4,5 g alle 6 h (evtl. plus Ciprofloxacin 400 mg alle 8 h). Vorher immer Blutkulturen abnehmen!",
+            "caution": "Nach 24 h Dosisanpassung (Nierenfunktion/TDM) und nach Erregernachweis gezielte Deeskalation prüfen."
+          },
+          {
+            "id": "sep-cap",
+            "label": "Schwere Pneumonie (CAP)",
+            "badge": "Pip/Taz + Azithromycin",
+            "sublabel": "CRB65 > 2 / Sepsis / resp. Insuffizienz",
+            "explanation": "Piperacillin/Tazobactam 4,5 g/6 h plus Azithromycin 500 mg/24 h (3 Tage). Alternative: Ceftriaxon 2 g/24 h (bei Pseudomonas-Risiko Meropenem 1 g/8 h).",
+            "caution": "Additiv Hydrocortison 200 mg/24 h als Perfusor bei schwerer CAP erwägen!"
+          },
+          {
+            "id": "sep-uro",
+            "label": "Urosepsis / Pyelonephritis",
+            "badge": "Ceftriaxon 2 g / 24 h",
+            "sublabel": "Urine (LUCCAASS+)",
+            "explanation": "Ceftriaxon 2 g/24 h (bei Sepsis 2 g/12 h an Tag 1 erwägen); Alternative: Piperacillin/Tazobactam 4,5 g/8 h. Nieren-Sono zum Ausschluss einer Harnstauung!",
+            "caution": "Bei rezidivierenden Infekten unbedingt bakteriologische Vorbefunde sichten und ggf. Katheter/Stauung umgehend sanieren."
+          },
+          {
+            "id": "sep-abd",
+            "label": "Peritonitis / Cholangiosepsis",
+            "badge": "Pip/Taz 4,5 g / 8 h",
+            "sublabel": "Abdomen (LUCCAASS+)",
+            "explanation": "Piperacillin/Tazobactam 4,5 g/8 h (Alternative: Meropenem 1 g/8 h). Bei unkomplizierterer Cholezystitis/Divertikulitis auch Ceftriaxon 2 g/24 h + Metronidazol 500 mg/8 h.",
+            "caution": "Frühzeitige chirurgische bzw. endoskopische (ERCP) Fokussanierung ist lebensentscheidend!"
+          },
+          {
+            "id": "sep-fasziitis",
+            "label": "Nekrotisierende Fasziitis",
+            "badge": "Pip/Taz + Clindamycin",
+            "sublabel": "Skin / Weichteile mit Sepsis",
+            "explanation": "Piperacillin/Tazobactam 4,5 g/8 h (oder Meropenem 2 g/8 h) PLUS Clindamycin 600 mg/8 h (Toxinhemmung!). Bei MRSA-Risiko zusätzlich Linezolid 600 mg/8 h.",
+            "caution": "IMMER sofortige chirurgische Intervention – niemals „nur“ antibiotisch behandeln!"
+          },
+          {
+            "id": "sep-meningitis",
+            "label": "Bakterielle Meningitis",
+            "badge": "Dexa + Ceftriaxon + Ampi",
+            "sublabel": "CNS (LUCCAASS+)",
+            "explanation": "Dexamethason 10 mg möglichst VOR Antibiotika (dann alle 6 h) + Ceftriaxon 2 g/12 h + Ampicillin 2 g/4 h + Aciclovir 10 mg/kg/8 h (solange virale Genese nicht sicher ausgeschlossen).",
+            "caution": "Niemals die Antibiose für CT oder verzögerte Lumbalpunktion aufschieben!"
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Frühzeitig zwischen septischem Schock (< 60 Min.) und Sepsis ohne Schock (Diagnostik + 3-h-Fenster) unterscheiden; LUCCAASS+ systematisch abarbeiten.",
+          "Noradrenalin-Perfusor (initial auch peripher) früh starten statt exzessiver Flüssigkeitsüberladung; bei Bedarf > 0,25–0,5 µg/kg/min an Vasopressin denken."
+        ],
+        "nursing": [
+          "Aktiv nach Knie-Marmorierung („Mottling“), Vigilanzänderung und NEWS2 ≥ 4 schauen; bei Schock sofort 2x2 Blutkultur-Sets VOR der ersten Antibiotika-Infusion abnehmen.",
+          "Noradrenalin-Perfusor (1 mg/50 ml, Start 20 ml/h) bzw. Push-Dose-Spritze (1 mg auf 100 ml → 10 µg/ml) griffbereit richten und stündliche Diurese (DK) dokumentieren."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1213-4",
+          "front": "Wofür steht das Notfallguru-Akronym „LUCCAASS“ bei der Sepsis-Fokussuche?",
+          "back": "Lung, Urine, Cardiac (Endokarditis), CNS, Abdomen, Arthritis, Spine (Spondylodiszitis), Skin (+ HNO/Zähne/Fremdkörper wie Tampons).",
+          "tag": "Sepsis · Fokussuche"
+        },
+        {
+          "id": "fc-1213-5",
+          "front": "Wo fällt beginnende Marmorierung („Mottling“) bei Sepsis meist zuerst auf – und wie mischt man laut Notfallguru Push-Dose-Noradrenalin?",
+          "back": "Marmorierung fällt meist zuerst an den KNIEN auf. Push-Dose Noradrenalin: 1 mg auf 100 ml NaCl (= 10 µg/ml) → 1–2 ml (10–20 µg) i.v. als Bolus.",
+          "tag": "Sepsis · Schock"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-radialispuls-mythos",
+      "order": 4,
+      "kind": "deep_dive",
+      "title": "Der Radialispuls-Mythos („Puls da = RR > 80 mmHg“)",
+      "subtitle": "Warum die alte ATLS-Faustregel von 1985 kein Blutdruckmessgerät ersetzt",
+      "estimated_minutes": 2,
+      "specialties": ["Präklinik", "Trauma", "Schockraum"],
+      "why_curated": "Kaum ein Lehrsatz hält sich in Ausbildung und Übergaben so hartnäckig wie „Radialispuls tastbar = RR systolisch > 80 mmHg“ – dabei fehlt dafür jede wissenschaftliche Grundlage.",
+      "core_summary": "Im Gastbeitrag auf news-papers.eu arbeiten Daniel Wohlfahrt, Robert Seifert und Gereon Schälte die Herkunft und Widerlegung der bekannten Puls-Blutdruck-Faustregel auf. Die Zuordnung (Radialispuls > 80 mmHg, Femoralispuls 70–80 mmHg, Karotispuls 60–70 mmHg) stammte aus der 1. Auflage des ATLS-Manuals von 1985 – ohne wissenschaftliche Validierung – und wurde später kommentarlos gestrichen. Empirische Studien (u. a. Poulton 1988; Deakin & Low 2000) zeigten, dass die tatsächlichen systolischen Drücke deutlich niedriger liegen können als geschätzt. Klinisches Fazit der Autoren: Ein fehlender oder schwacher Radialispuls ist ein ernstes Alarmsignal, ein tastbarer Puls liefert jedoch keinen verlässlichen Druckwert zur Therapiesteuerung.",
+      "key_numbers": [
+        "Ursprung der Faustregel: 1. Auflage des ATLS-Manuals (1985) – ungeprüft übernommen, später kommentarlos gestrichen",
+        "Wissenschaftliche Widerlegung u. a. durch Poulton (1988) und Deakin & Low (2000)",
+        "Praxis-Merksatz: Pulsstatus = schnelles Alarmsignal, aber NIEMALS ein Messgerät!"
+      ],
+      "red_flags": [
+        "Sich bei einem tastbaren Radialispuls niemals in Sicherheit wiegen – der reale systolische Druck kann deutlich unter 80 mmHg liegen!",
+        "Transparenz-Hinweis: Der Server von news-papers.eu lieferte beim Direktabruf HTTP 503/Timeout – die Kernpunkte wurden über verifizierte Web-Referenzen zum Beitrag zusammengefasst."
+      ],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "Verifizierte Zusammenfassung (Server 503)",
+        "source_type": "FOAMed Fachbeitrag",
+        "authors": "Daniel Wohlfahrt, Robert Seifert, Gereon Schälte",
+        "journal_or_platform": "news-papers.eu",
+        "published_date": "Dezember 2026",
+        "url": "https://news-papers.eu/?p=21356",
+        "audit_note": "Direktabruf von news-papers.eu scheiterte mit Timeout/503; Autoren, ATLS-1985-Herkunft und Kernfazit über Web-Index verifiziert, keine ungesicherten Einzelzahlen erfunden."
+      },
+      "clinical_case": {
+        "setting": "Präklinik / Schockraum · Trauma-Übergabe",
+        "scenario": "Bei einem Polytrauma-Patienten nach Verkehrsunfall meldet ein Helfer: „Ich taste noch einen Radialispuls – dann ist der Blutdruck sicher noch über 80 mmHg, wir können erst mal in Ruhe umlagern.“",
+        "question": "Wie bewertest du diese Aussage evidenzbasiert?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Korrekt – die aktuelle ATLS-Leitlinie garantiert bei tastbarem Radialispuls einen systolischen Druck von mindestens 80 mmHg",
+            "is_correct": false,
+            "feedback": "Mythos! Die Regel stammte ungeprüft aus der 1. ATLS-Auflage (1985), wurde längst gestrichen und empirisch widerlegt."
+          },
+          {
+            "id": "b",
+            "label": "Falsch – ein tastbarer Radialispuls schließt eine schwere Hypotonie (< 80 mmHg) nicht aus; sofort objektive Blutdruckmessung (NIBP / früh Arterie) etablieren",
+            "is_correct": true,
+            "feedback": "Genau! Der Pulsstatus dient als rasches klinisches Warnzeichen (fehlender Puls = Alarm!), ersetzt aber niemals eine echte Blutdruckmessung."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Radialis > 80 · Femoralis > 70 · Carotis > 60 mmHg“",
+          "old_dogma": "Über den Tastort des Pulses lässt sich im Notfall zuverlässig der minimale systolische Blutdruck abschätzen.",
+          "new_evidence": "Unbelegter Mythos aus ATLS 1985 – empirische Studien widerlegen feste Druckgrenzen. Der Puls ist ein Alarmsignal, kein Manometer!",
+          "evidence_detail": "Wohlfahrt, Seifert & Schälte (news-papers.eu 2026) mit Bezug auf Poulton (1988) und Deakin & Low (2000)."
+        }
+      ],
+      "perspectives": {
+        "physician": [
+          "Therapieentscheidungen (Volumen, Blutprodukte, permissive Hypotonie, Katecholamine) niemals auf Basis der 80/70/60-Pulsregel steuern.",
+          "Bei instabilen Traumapatienten frühzeitig objektive Messung (NIBP bzw. invasive Arterie) etablieren."
+        ],
+        "nursing": [
+          "Im Erstkontakt Pulsqualität als schnelles Warnsignal melden („Radialispuls kaum tastbar“), aber umgehend automatische NIBP-Messung starten statt Schätzwerte zu dokumentieren.",
+          "Bei Auszubildenden den 80-mmHg-Mythos aktiv korrigieren."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1213-6",
+          "front": "Woher stammt die Regel „Radialispuls tastbar = RR > 80 mmHg“ und wie ist sie heute einzuordnen?",
+          "back": "Sie stammt ungeprüft aus dem 1. ATLS-Manual (1985), wurde später gestrichen und in Studien widerlegt. Ein fehlender Puls ist ein Alarmsignal – ein tastbarer Puls ist kein Blutdruckmessgerät!",
+          "tag": "Präklinik · Mythos"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-awmf-doppelpack",
+      "order": 5,
+      "kind": "deep_dive",
+      "title": "Zwei neue AWMF-Leitlinien: Parenterale Antibiotika & Zervikale Dissektionen",
+      "subtitle": "S2k 082-006 (Version 2.0, Dez. 2026) & S1 030-005 (Version 8.0, DGN) im klinischen Überblick",
+      "estimated_minutes": 3,
+      "specialties": ["Neurologie & Infektiologie", "Intensivstation", "Schockraum"],
+      "why_curated": "Zwei zentrale deutschsprachige Leitlinien wurden 2026 umfassend aktualisiert – eine für die tägliche empirische Antibiotikatherapie im Krankenhaus, die andere erstmals seit 2016 für Dissektionen hirnversorgender Arterien.",
+      "core_summary": "1) S2k-Leitlinie „Kalkulierte parenterale Initialtherapie bakterieller Erkrankungen bei Erwachsenen“ (AWMF 082-006, Version 2.0, Dez. 2026, gültig bis 2031, PEG): Standardwerk für die stationäre empirische Antiinfektiva-Therapie mit starkem Fokus auf Antimicrobial Stewardship (frühe Deeskalation), PK/PD-Optimierung inkl. Therapeutischem Drug-Monitoring (TDM) bei Kritisch Kranken, geriatrische Besonderheiten sowie 3GCR/4GCR-MRGN. 2) S1-Leitlinie „Spontane Dissektionen der extra- und intrakraniellen hirnversorgenden Arterien“ (AWMF 030-005, Version 8.0, Sept. 2026, DGN, federführend Prof. Jens Minnerup): Erstes Update seit 2016. Dissektionen sind insgesamt selten, aber eine häufige Schlaganfallursache bei jungen Menschen (Kern: intramurale Blutung). Diagnostisch sind MRT/MRA (T1-FatSat für das intramurale Hämatom) und moderne CT-Angiographie (≥ 64 Zeilen, Sensitivität 92–100 %) Standard, Farbduplex dient dem Verlauf, DSA bleibt Ausnahmen vorbehalten. Neu aufgenommen wurden Genetik (< 5 % monogenetisch), fibromuskuläre Dysplasie, Sport und Geburt; endovaskuläres Stenting bleibt Einzelfällen vorbehalten.",
+      "key_numbers": [
+        "AWMF 082-006 (S2k, Version 2.0, Dez. 2026–2031): Schwerpunkte AMS-Deeskalation, PK/PD & TDM, Geriatrie, MRGN",
+        "AWMF 030-005 (S1, Version 8.0, DGN, Sept. 2026): Erste Überarbeitung seit Januar 2016",
+        "Dissektions-Diagnostik: Moderne CTA (≥ 64 Zeilen) erreicht 92–100 % Sensitivität; MRT mit T1-FatSat weist intramurales Hämatom direkt nach",
+        "Genetik bei zervikaler Dissektion: Monogenetische Bindegewebserkrankungen selten (< 5 % der Fälle)"
+      ],
+      "red_flags": [
+        "Bei jungen Erwachsenen mit einseitigem Kopf-/Nackenschmerz, Horner-Syndrom oder fokaler Neurologie (auch nach Sport/Chirotherapie/Geburt) sofort an eine zervikale Gefäßdissektion denken!",
+        "Transparenz-Hinweis: Das AWMF-JS-Portal erlaubte keinen direkten PDF-Download im Skript – ausgewertet wurden die AWMF-Detailseite (030-005) und offizielle Fachgesellschafts-Übersichten (PEG/DGN). Für exakte Substanztabellen bitte Original-PDF im AWMF-Register öffnen."
+      ],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "AWMF-Detailseite & Fachgesellschafts-Übersicht",
+        "source_type": "AWMF S2k- & S1-Leitlinien (2026)",
+        "authors": "Paul-Ehrlich-Gesellschaft (082-006) & Deutsche Gesellschaft für Neurologie / Prof. J. Minnerup (030-005)",
+        "journal_or_platform": "AWMF Leitlinienregister",
+        "published_date": "Sept. / Dez. 2026",
+        "url": "https://register.awmf.org/de/leitlinien/detail/082-006",
+        "secondary_url": "https://register.awmf.org/de/leitlinien/detail/030-005",
+        "audit_note": "AWMF-Detailtext (030-005: 2.002 Zeichen) + offizielle DGN-/PEG-Zusammenfassungen ausgewertet; Langfassungs-PDFs direkt über die beiden AWMF-Links abrufbar."
+      },
+      "clinical_case": {
+        "setting": "Notaufnahme · Neurologie / Stroke",
+        "scenario": "Ein 34-jähriger Patient kommt nach intensivem Krafttraining mit plötzlich aufgetretenem einseitigem Nackenschmerz rechts, rechtsseitiger Ptosis/Miosis (Horner-Syndrom) und einer diskreten linksseitigen Armschwäche in die ZNA.",
+        "question": "Welche Verdachtsdiagnose und Akut-Bildgebung stehen gemäß der neuen DGN-S1-Leitlinie (030-005) im Vordergrund?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Spontane Karotisdissektion → sofortige Schnittbildgebung inkl. Gefäßdarstellung (CTA oder MRT/MRA mit T1-FatSat)",
+            "is_correct": true,
+            "feedback": "Richtig! Bei jungen Menschen sind Dissektionen eine häufige Schlaganfallursache (klassische Trias: Nackenschmerz, Horner, Ischämie). Moderne CTA (92–100 % Sensitivität) oder MRT/MRA mit T1-FatSat sichern die Diagnose rasch."
+          },
+          {
+            "id": "b",
+            "label": "Primär digitale Subtraktionsangiographie (DSA) und routinemäßiges sofortiges Stenting der Arterie",
+            "is_correct": false,
+            "feedback": "Nein! Die S1-Leitlinie betont: DSA bleibt wegen Invasivität unklaren Fällen/Interventionen vorbehalten, und Stenting spielt nur bei speziellen Ausnahmen (z. B. rezidivierende Ischämien trotz medikamentöser Therapie) eine Rolle."
+          }
+        ]
+      },
+      "interactive_tool": {
+        "kind": "dosing_cards",
+        "title": "Kernbausteine beider AWMF-Updates 2026",
+        "subtitle": "Direkt anwendbare Leitlinien-Prinzipien für ZNA & ITS",
+        "dosing_cards": [
+          {
+            "name": "082-006: PK/PD & TDM",
+            "dose": "Optimierte Betalaktam-Gabe",
+            "indication": "Kritisch kranke / septische ITS-Patienten",
+            "mechanism_or_note": "Pharmakokinetik/-dynamik (z. B. prolongierte/kontinuierliche Infusion) + Therapeutisches Drug-Monitoring sichern Wirkspiegel und senken Toxizität.",
+            "cave": "Nierenfunktion (inkl. Hyperfiltration bei Sepsis!) regelmäßig prüfen."
+          },
+          {
+            "name": "082-006: AMS & Deeskalation",
+            "dose": "Re-Evaluation nach 48–72 h",
+            "indication": "Jede kalkulierte parenterale Initialtherapie",
+            "mechanism_or_note": "Nach Vorliegen mikrobiologischer Befunde konsequent schmaler stellen oder absetzen, um MRGN-Resistenzen zu begrenzen.",
+            "cave": "Vor erster Gabe immer adäquate mikrobiologische Proben sichern."
+          },
+          {
+            "name": "030-005: Dissektions-Diagnostik",
+            "dose": "CTA (92–100 %) / MRT T1-FatSat",
+            "indication": "V. a. extra-/intrakranielle Gefäßdissektion",
+            "mechanism_or_note": "Nachweis des intramuralen Hämatoms; Farbduplex für Primär- und Verlaufsdiagnostik; DSA nur in Ausnahmefällen.",
+            "cave": "Auch nach Sport oder Geburt bei jungen Patient:innen an Dissektion denken."
+          },
+          {
+            "name": "030-005: Sekundärprävention",
+            "dose": "Antithrombotisch (TAH / AK)",
+            "indication": "Vermeidung ischämischer Schlaganfälle",
+            "mechanism_or_note": "Differenzierte antithrombotische Therapie nach individuellem Risikoprofil (inkl. Berücksichtigung von DOAKs im klinischen Alltag).",
+            "cave": "Operatives/endovaskuläres Stenting bleibt strikten Einzelfällen vorbehalten."
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Bei empirischer Antibiose im Schockraum/ITS direkt Re-Evaluations-Zeitpunkt (AMS-Deeskalation) und bei Kritisch Kranken TDM/Infusionsdauer mitdenken (AWMF 082-006).",
+          "Bei jungen Schlaganfall-/Nackenschmerz-Patient:innen niedrigschwellig CTA/MRA zur Dissektionsabklärung veranlassen (AWMF 030-005)."
+        ],
+        "nursing": [
+          "Bei geplanter prolongierter Betalaktam-Infusion auf eigene Leitung/Kompatibilität und pünktlichen Start der Initialdosis achten.",
+          "Bei Stroke-Patient:innen mit Nackenschmerz oder Ptosis/Anisokorie Beobachtungen sofort an das Stroke-Team melden (wichtiger Hinweis auf Dissektion)."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1213-7",
+          "front": "Welche Schnittbildgebungen sind laut der neuen DGN-S1-Leitlinie (030-005) Standard zum Nachweis einer zervikalen Gefäßdissektion?",
+          "back": "MRT/MRA (insb. T1-Wichtung mit Fat Saturation für das intramurale Hämatom) und moderne CT-Angiographie (≥ 64 Zeilen, Sensitivität 92–100 %); Farbduplex im Verlauf, DSA nur in Ausnahmen.",
+          "tag": "Neurologie · Dissektion"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-litfl-laryngoscopy",
+      "order": 6,
+      "kind": "ticker",
+      "title": "Medizingeschichte (LITFL): Evolution des Laryngoskops (1947–1977)",
+      "subtitle": "Von der „Eisernen Lunge“ über den ersten Spiegel-Spatel bis zum 110°-Geburtshilfe-Griff",
+      "estimated_minutes": 1,
+      "specialties": ["Atemweg & Beatmung", "Didaktik & Fortbildung"],
+      "why_curated": "Ein unterhaltsamer Rückblick bei Life in the Fast Lane, der zeigt, dass fast jede heutige Spatel-Geometrie aus ganz konkreten klinischen Hindernissen am Patientenbett entstand.",
+      "core_summary": "Zwischen 1947 und 1977 lösten Anästhesist:innen ganz praktische Intubations-Probleme durch kreative Spatel-Modifikationen: Foregger winkelte den Macintosh-Griff auf 135° ab, weil der Metallkragen der „Eisernen Lunge“ bei Polio-Patienten im Weg war; Ephraim Siker (1956) setzte einen Edelstahlspiegel in den 135°-Knick und schuf damit einen frühen indirekten Vorläufer der Videolaryngoskopie; Bizzarri & Giuffrida (1958) entfernten den vertikalen Flansch gegen Schneidezahnverletzungen; und John Kessell (1977) öffnete den Griff-Winkel von 90° auf 110°, damit der Griff in der Geburtshilfe nicht an der Brust oder der Hand des Krikoiddruck-Assistenten anschlug.",
+      "key_numbers": [
+        "1952: Oxford-Infant-Blade (Bryce-Smith & Salt) für seltene Neugeborenen-Intubationen",
+        "1956: Siker-Spiegel-Spatel (135°-Spiegel) als indirekter Vorläufer moderner Videolaryngoskopie",
+        "1977: Kessell-Geburtshilfe-Laryngoskop (Griffwinkel 90° → 110° gegen Hindernisse)"
+      ],
+      "red_flags": [],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Volltext ausgewertet",
+        "source_type": "FOAMed Medizingeschichte",
+        "authors": "T. Jones / Life in the Fast Lane (LITFL)",
+        "journal_or_platform": "LITFL",
+        "published_date": "2026",
+        "url": "https://litfl.com/history-of-laryngoscopy-1947-1977/",
+        "audit_note": "Vollständiger Artikel (10.096 Zeichen) ausgelesen."
+      }
+    },
+    {
+      "id": "2026-12-13-ticker-thinktank-ekg",
+      "order": 7,
+      "kind": "ticker",
+      "title": "Think Tank Notfallmedizin 2027 & EKG-Blog #556",
+      "subtitle": "Zukunftskonferenz am Bodensee (09.–10.03.2027) & EKG-Fall „A Woman with Palpitations“",
+      "estimated_minutes": 1,
+      "specialties": ["Didaktik & Fortbildung", "Kardiologie", "Psychosozial & Team"],
+      "why_curated": "Zwei praxisnahe Tipps zum Weiterdenken: eine strategische Zukunftskonferenz zur Weiterentwicklung der Notfallmedizin sowie ein klassisches EKG-Rätsel zum eigenen Üben.",
+      "core_summary": "• Think Tank Notfallmedizin 2027 (09.–10. März 2027, Hotel Kaiserstrand, Lochau am Bodensee): Strategische Zukunftskonferenz der Stiftung Binz Steigerwald, die Expert:innen aus Notfallmedizin, Wissenschaft und Technologie zusammenbringt, um Megatrends, neue Forschungsbedarfe und interprofessionelle Zusammenarbeit für künftige Förderprojekte zu gestalten. • ECG Blog #556 („A Woman with Palpitations“): Klinischer EKG-Fall bei wiederholten Palpitationen – da die visuelle Kurvenanalyse im Mittelpunkt steht, lohnt der direkte Blick in den Original-Blog.",
+      "key_numbers": ["Think Tank Termin: 09.–10. März 2027, Lochau am Bodensee (Stiftung Binz Steigerwald)"],
+      "red_flags": [],
+      "source": {
+        "status": "ticker",
+        "status_label": "Praxis-Ticker · Event & EKG-Fall",
+        "source_type": "Konferenz-Hinweis & EKG-Fallblog",
+        "authors": "Stiftung Binz Steigerwald / news-papers.eu & ECG Interpretation Blog",
+        "journal_or_platform": "news-papers.eu & ekgblog.com",
+        "published_date": "Dezember 2026",
+        "url": "https://www.ekgblog.com/2026/12/ecg-blog-556-woman-with-palpitations.html",
+        "secondary_url": "https://news-papers.eu/?p=21374",
+        "audit_note": "Think-Tank-Daten über Web-Index verifiziert (news-papers.eu Server hatte 503); EKG-Blog #556 rein visuelles EKG → Direktlink nutzen."
+      }
+    }
+  ]
+}

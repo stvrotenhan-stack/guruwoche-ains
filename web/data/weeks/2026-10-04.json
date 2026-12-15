@@ -1,0 +1,436 @@
+{
+  "week_id": "2026-10-04",
+  "display_date": "04. Oktober 2026",
+  "title": "GuruWoche vom 04.10.2026",
+  "guruwoche_url": "https://www.notfallguru.de/blog/guruwoche-2026-10-04",
+  "generated_at": "2026-11-26T14:26:00",
+  "executive_brief": "Archiv-Ausgabe mit Schockraum-Klassikern: Konventionelle Reanimation vor ECPR maximal ausreizen (Pre-Charging, Pad-Position, Vector Change & DSED), der komplette Notfallguru-Algorithmus für Tracheostoma-Notfälle sowie wichtige Evidenz zum physiologisch schwierigen Atemweg (Pin-Up Docs / PREOXI).",
+  "audio_url": null,
+  "topics": [
+    {
+      "id": "2026-10-04-before-ecpr",
+      "order": 1,
+      "kind": "deep_dive",
+      "title": "Before ECPR: Schockbare Reanimation maximal optimieren",
+      "subtitle": "Pre-Charging, See-Through-Defis, Pad-Position, Vector Change & DSED vom #TheBigSick",
+      "estimated_minutes": 3,
+      "specialties": ["Schockraum", "Kardiologie", "Präklinik"],
+      "why_curated": "Die meisten Kliniken haben kein ECPR/ECMO – Prof. Sheldon Cheskes bringt es auf den Punkt: Es ergibt keinen Sinn, ECPR aufzubauen, bevor alle Stellschrauben der konventionellen Defibrillation ausgereizt sind.",
+      "core_summary": "Simon Carley (St. Emlyn's) fasst die Resuscitator-Debatte der Konferenz „The Big Sick“ in Zermatt zusammen. Kernaussage: Viele Abläufe im ALS (z. B. starre 2-Minuten-Zyklen) entstanden aus Pragmatismus, nicht aus harten Studien. Moderne See-Through-Defibrillatoren zeigen den Rhythmus bereits unter Kompressionen – doppeltes Pausieren entfällt durch konsequentes Pre-Charging! Jede 10-Sekunden-Pause kostet rund 20 mmHg diastolischen Blutdruck (Koronarperfusion). Zudem sitzen antero-laterale Pads in der Praxis oft viel zu weit medial/kaudal (Zitat Cheskes: „We’re not trying to defibrillate the spleen, stomach or breast“). Nach 3 frustranen Schocks folgt mit einem Defibrillator Vector Change (antero-posterior), mit zwei Geräten die doppel-sequentielle Defibrillation (DSED) – in der DOSE-VF-Studie verbesserte nur DSED das neurologisch intakte Überleben signifikant.",
+      "key_numbers": [
+        "10 Sekunden Thoraxkompressionspause → geschätzter Verlust von ~20 mmHg diastolischem Druck / CPP",
+        "Nach 3 frustranen Schocks (1 Defi): Vector Change (AP-Position) → erhöhte ROSC-Rate in DOSE-VF",
+        "Nach 3 frustranen Schocks (2 Defis): DSED → in DOSE-VF einziger Arm mit signifikant höherem neurologisch intaktem Überleben"
+      ],
+      "red_flags": [
+        "Nicht zweimal für einen Schock stoppen (1. Rhythmuscheck, 2. Laden) – Defibrillator bereits während der Kompressionen vorladen (Pre-Charging)!",
+        "Laterales Pad hoch in die Axilla und wirklich LATERAL kleben (nicht unter den Rippenbogen oder vor die vordere Axillarlinie).",
+        "Hinweis der Autoren: Einige Diskussionspunkte (z. B. Abweichung von 2-Minuten-Zyklen oder DSED) sind in lokalen/ERC-Leitlinien teils noch nicht verankert – lokale SOPs beachten."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Volltext ausgewertet",
+        "source_type": "FOAMed Konferenz-Review",
+        "authors": "Simon Carley (Diskussion u. a. mit Prof. Sheldon Cheskes)",
+        "journal_or_platform": "St. Emlyn's Blog (#TheBigSick Zermatt)",
+        "published_date": "2026",
+        "url": "https://www.stemlynsblog.org/before-ecpr-optimising-shockable-cardiac-arrest-at-the-big-sick/",
+        "audit_note": "Blog-Volltext (11.630 Zeichen) vollständig ausgelesen inkl. der nummerierten Praxis-Thesen und DOSE-VF-Einordnung."
+      },
+      "clinical_case": {
+        "setting": "Schockraum · Refraktäres Kammerflimmern",
+        "scenario": "Ein 58-jähriger Patient bleibt trotz hochwertiger Thoraxkompressionen nach 3 biphasischen Schocks über antero-laterale Pads im Kammerflimmern. Ein zweiter Defibrillator steht direkt auf dem Nachbarplatz bereit; ECPR gibt es im Haus nicht.",
+        "question": "Welche Maßnahme hat laut DOSE-VF (und der Diskussion bei #TheBigSick) die stärkste Evidenz für neurologisch intaktes Überleben?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Unverändert im selben antero-lateralen Vektor weiterschocken und nach jedem Zyklus 10 Sekunden zum Laden pausieren",
+            "is_correct": false,
+            "feedback": "Suboptimal: 10 Sekunden Pause kosten ~20 mmHg Koronarperfusionsdruck, und nach 3 frustranen Schocks sinkt die Erfolgschance im unveränderten Stromvektor deutlich."
+          },
+          {
+            "id": "b",
+            "label": "Auf Vector Change (AP) wechseln bzw. – da ein zweiter Defibrillator verfügbar ist – DSED (Doppel-Sequentielle Defibrillation) mit Pre-Charging erwägen",
+            "is_correct": true,
+            "feedback": "Richtig! Laut St. Emlyn's/DOSE-VF steigerte Vector Change den ROSC, während DSED als einziger Arm auch das neurologisch intakte Überleben signifikant verbesserte – immer bei strikter Minimierung der Pausenzeit (Pre-Charging)."
+          },
+          {
+            "id": "c",
+            "label": "Das laterale Pad weiter nach vorne und unter den Rippenbogen versetzen, damit es besser klebt",
+            "is_correct": false,
+            "feedback": "Genau der häufigste Praxisfehler! Zitat Sheldon Cheskes: „Wir wollen nicht Milz, Magen oder Brust defibrillieren.“ Das laterale Pad gehört hoch in die Axilla und klar lateral."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "Doppeltes Stoppen beim Defibrillieren",
+          "old_dogma": "Kompression stoppen → Rhythmus checken → weiterdrücken während der Defi lädt → erneut stoppen → schocken.",
+          "new_evidence": "Defibrillator bereits während der Kompressionen vorladen (Pre-Charging) und See-Through-Funktion nutzen – nur eine ultrakurze Pause für Bestätigung & Schock!",
+          "evidence_detail": "Jede 10-Sekunden-Unterbrechung senkt den diastolischen Blutdruck/CPP um ca. 20 mmHg und reduziert die Schockeffektivität."
+        },
+        {
+          "title": "ERC empfiehlt Vector Change, aber nicht DSED",
+          "old_dogma": "Bei refraktärem VF reicht ein Vektorwechsel aus; DSED beschädigt die Geräte.",
+          "new_evidence": "Sorge vor Defi-Schäden schwindet zunehmend, und in DOSE-VF verbesserte nur DSED (nicht VC allein) das neurologisch intakte Überleben statistisch signifikant.",
+          "evidence_detail": "Mit 1 Defi nach 3 Schocks: Vector Change (AP). Mit 2 Defis nach 3 Schocks: DSED (sofern lokal freigegeben)."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "checklist",
+        "title": "High-Performance Defibrillations-Check",
+        "subtitle": "Die wichtigsten Optimierungen bei schockbarem Kreislaufstillstand",
+        "checklist_steps": [
+          {
+            "id": "pad-pos",
+            "title": "Pad-Position sofort korrigieren",
+            "detail": "Laterales Pad hoch in die Axilla & wirklich lateral (oder frühzeitig AP-Position mit geringerer Impedanz erwägen).",
+            "critical": true
+          },
+          {
+            "id": "precharge",
+            "title": "Konsequentes Pre-Charging",
+            "detail": "Defibrillator vor Ablauf des Zyklus unter laufender Thoraxkompression laden → Hands-off-Zeit minimieren.",
+            "critical": true
+          },
+          {
+            "id": "seethrough",
+            "title": "See-Through-Rhythmusanalyse nutzen",
+            "detail": "Wenn der Defi Artefaktfilterung bietet, Rhythmus vorab beurteilen statt 10 Sekunden blind für den Check zu pausieren.",
+            "critical": false
+          },
+          {
+            "id": "escalate-3",
+            "title": "Nach 3 frustranen Schocks Strategie wechseln",
+            "detail": "1 Defi vorhanden → neue Pads antero-posterior (Vector Change). 2 Defis vorhanden → DSED (gemäß lokaler SOP).",
+            "critical": true
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Bei anhaltendem VF nach dem 3. Schock aktiv Vektorwechsel (AP) bzw. DSED ansagen statt passiv weiterzuschocken.",
+          "Team auf minimierte Hands-off-Zeit (< 5 s) und konsequentes Pre-Charging führen."
+        ],
+        "nursing": [
+          "Auf korrekte, wirklich laterale/axilläre Pad-Position achten und bei drohendem 3. frustranem Schock bereits ein zweites Paar Klebeelektroden (und ggf. 2. Defi) bereitlegen.",
+          "Pre-Charging 15 Sekunden vor Rhythmuscheck einspielen und sichere Entladung koordinieren, falls kein schockbarer Rhythmus vorliegt."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1004-1",
+          "front": "Warum warnt Prof. Sheldon Cheskes bei der antero-lateralen Defi-Pad-Position vor dem häufigsten Klebefehler?",
+          "back": "Das laterale Pad klebt oft zu weit anterior und unter dem Rippenbogen („Wir wollen nicht Milz, Magen oder Brust defibrillieren“) → es gehört hoch in die Axilla und streng lateral!",
+          "tag": "Reanimation · Defibrillation"
+        },
+        {
+          "id": "fc-1004-2",
+          "front": "Was unterscheidet Vector Change (VC) und DSED in der DOSE-VF-Studie nach 3 frustranen Schocks?",
+          "back": "Beide erhöhten ROSC, aber nur DSED (2 Defibrillatoren) verbesserte in DOSE-VF auch das neurologisch intakte Überleben statistisch signifikant.",
+          "tag": "Reanimation · DSED"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-04-tracheostoma",
+      "order": 2,
+      "kind": "deep_dive",
+      "title": "Tracheostoma-Notfälle: Atemnot, Blutung & Kanülenwechsel",
+      "subtitle": "Laryngektomie erkennen, richtig oxygenieren und strukturiert rekanülieren",
+      "estimated_minutes": 3,
+      "specialties": ["Atemweg & Beatmung", "Schockraum", "Intensivstation", "Präklinik"],
+      "why_curated": "Patient:innen mit Tracheostoma haben oft keine Atemwegs-Alternative – Unsicherheit im Akutfall führt zu fatalen Fehlentscheidungen (z. B. oraler Intubationsversuch bei Laryngektomie).",
+      "core_summary": "Das Notfallguru-Kapitel differenziert zunächst zwischen dilatativem (meist transient auf ITS) und chirurgischem Tracheostoma. Die lebensentscheidende Frage bei chirurgischem Stoma lautet: Ist der Larynx erhalten (orale Intubation theoretisch möglich) oder wurde laryngektomiert (KEINE Verbindung zwischen Mund/Rachen und Trachea → orale Intubation unmöglich!)? Bei akuter Dyspnoe gilt: Sauerstoff über das Tracheostoma (bei Unklarheit über Laryngektomie parallel an Stoma UND Mund/Nase), Durchgängigkeit per Absaugkatheter prüfen, bei Verlegung ohne adäquate Oxygenierung unverzüglich den Kanülenwechsel einleiten (Ersatz-Kanüle → Woodbridge-Tubus 6,0 → Endotrachealtubus 6,0 nur bis zum Verschwinden des Cuffs, Cuffdruck 20–30 cmH2O).",
+      "key_numbers": [
+        "Ersatz-Hierarchie: 1. Frische Trachealkanüle (gleiche Größe) → 2. Woodbridge-Tubus 6,0 → 3. Endotrachealtubus 6,0",
+        "Ziel-Cuffdruck nach Neuanlage: ca. 20–30 cmH2O; bei ETT nur bis zum Verschwinden des Cuffs vorschieben (Gefahr einseitiger Intubation!)",
+        "Achtung Sprechkanüle: Eine eingesetzte Sprechkanüle ist ungeblockt!"
+      ],
+      "red_flags": [
+        "Bei laryngektomierten Patient:innen gibt es KEINE anatomische Verbindung zwischen Mund/Rachen und Trachea – jeder orale Intubationsversuch ist unmöglich und kostet tödliche Minuten!",
+        "Ersatz-Endotrachealtubus nicht zu tief über das Stoma vorschieben → sofortige Auskultation zum Ausschluss einer einseitigen Intubation.",
+        "Tracheostoma-Notfall-Set (frische Kanüle korrekter Größe + Wechselmaterial) muss bei jedem tracheotomierten Patienten permanent in Griffweite liegen."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Notfallguru-Kapitel ausgewertet",
+        "source_type": "Klinischer Notfallalgorithmus (Notfallguru)",
+        "authors": "Notfallguru Redaktion",
+        "journal_or_platform": "Notfallguru.de (Spezielle HNO-Notfälle)",
+        "published_date": "17.06.2026",
+        "url": "https://www.notfallguru.de/leitsymptome/kopf-und-neuro/hno#tracheostoma",
+        "audit_note": "Gesamtes Kapitel 'Tracheostoma-Notfälle' (Hintergrund, Dyspnoe-Checkliste, Wechsel-Checkliste) aus 24.014 Zeichen Volltext ausgewertet."
+      },
+      "clinical_case": {
+        "setting": "Notaufnahme · Akute Atemnot",
+        "scenario": "Ein 68-jähriger Patient mit chirurgischem Tracheostoma nach Kehlkopf-Karzinom (unklar, ob vollständig laryngektomiert) entwickelt akute schwerste Dyspnoe (SpO2 76 %). Der Absaugkatheter lässt sich nicht durch die Kanüle vorschieben.",
+        "question": "Wie gehst du strukturiert vor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sofort Narkose einleiten und orotracheal über den Mund intubieren",
+            "is_correct": false,
+            "feedback": "Lebensgefährlich! Bei unklarem Larynx-Status (Z. n. Kehlkopf-Karzinom) kann der Patient laryngektomiert sein – dann gibt es keine Verbindung zwischen Mund und Trachea!"
+          },
+          {
+            "id": "b",
+            "label": "O2 über Stoma UND Mund/Nase geben, Verstärkung/Fiberoptik rufen, Kanüle entblocken & entfernen und über das Stoma rekanülieren (Ersatzkanüle oder 6,0-Tubus nur bis Cuff verschwindet)",
+            "is_correct": true,
+            "feedback": "Richtig! Genau das ist der sichere Notfallguru-Algorithmus: Bei Unklarheit dual oxygenieren, verlegte Kanüle entfernen, Stoma mit Spekulum aufhalten und Ersatzkanüle bzw. 6,0er Woodbridge-/Endotrachealtubus sicher einführen."
+          },
+          {
+            "id": "c",
+            "label": "Die verlegte Kanüle unbedingt belassen, damit das Stoma nicht zufällt, und weiter mit Druck beuteln",
+            "is_correct": false,
+            "feedback": "Falsch: Ist die Kanüle nicht durchgängig und keine Oxygenierung möglich, muss sie entfernt und gewechselt werden – an einer blockierten Kanüle erstickt der Patient."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Im Zweifel immer oral intubieren“",
+          "old_dogma": "Wenn ein Tracheostoma Probleme macht, intubiert man einfach wie gewohnt über den Mund.",
+          "new_evidence": "Vorher zwingend klären: Larynx erhalten vs. Laryngektomie! Nach Laryngektomie besteht keine Verbindung zwischen Mund und Trachea – nur der Weg über das Stoma rettet.",
+          "evidence_detail": "Bei Unklarheit immer dual oxygenieren (Stoma + Mund/Nase) und über das Stoma mit 6,0-Tubus / Ersatzkanüle sichern."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "checklist",
+        "title": "Checkliste: Notfall-Wechsel der Trachealkanüle",
+        "subtitle": "Direkt nach dem Notfallguru-HNO-Algorithmus zum Durchgehen & Trainieren",
+        "checklist_steps": [
+          {
+            "id": "ts-1",
+            "title": "1. Dual oxygenieren & Hilfe rufen",
+            "detail": "O2 über Tracheostoma (bei Unklarheit über Laryngektomie zusätzlich über Mund/Nase); HNO/Verstärkung & dünnes Bronchoskop/Fiberoptik anfordern.",
+            "critical": true
+          },
+          {
+            "id": "ts-2",
+            "title": "2. Ersatzmaterial in Hierarchie bereitlegen",
+            "detail": "1. Ersatz-Trachealkanüle → 2. Woodbridge-Tubus 6,0 → 3. Endotrachealtubus 6,0 + Nasenspekulum.",
+            "critical": true
+          },
+          {
+            "id": "ts-3",
+            "title": "3. Schienung nutzen (falls noch minimal durchgängig)",
+            "detail": "Bougie oder weichen Absaugkatheter mit abgeschnittenem Anschlussstück als Führungsschiene einbringen.",
+            "critical": false
+          },
+          {
+            "id": "ts-4",
+            "title": "4. Alte Kanüle entblocken & entfernen",
+            "detail": "Optimal unter laufender Absaugung herausziehen; Stoma-Öffnung vorsichtig mit Nasenspekulum aufhalten.",
+            "critical": true
+          },
+          {
+            "id": "ts-5",
+            "title": "5. Rekanülieren & Lage kontrollieren",
+            "detail": "Neue Kanüle einführen und blocken (Cuffdruck 20–30 cmH2O). Bei ETT: nur bis zum Verschwinden des Cuffs! Beidseitig auskultieren & SpO2/etCO2 prüfen.",
+            "critical": true
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Sofort den Tracheostoma-Typ klären (dilatativ vs. chirurgisch; Larynx erhalten vs. Laryngektomie) und Fiberoptik bei erschwertem Wechsel früh nutzen.",
+          "Falls Rekanülierung unmöglich („Loch ist zu“): orotracheale Intubation nur bei erhaltenem Larynx – sonst chirurgischer Atemweg."
+        ],
+        "nursing": [
+          "Bei jedem tracheotomierten Patienten direkt bei Schichtübernahme prüfen, ob Ersatzkanüle (korrekte Größe!), Absaugung, Nasenspekulum und 6,0-Tubus griffbereit am Bett liegen.",
+          "Nach Wechsel Cuffdruck direkt auf 20–30 cmH2O messen und einseitige Beatmung bei ETT-Nutzung im Blick behalten."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1004-3",
+          "front": "Welche 3-stufige Material-Hierarchie empfiehlt Notfallguru beim Notfall-Wechsel einer Trachealkanüle?",
+          "back": "1. Ersatz-Trachealkanüle (korrekte Größe) → 2. Woodbridge-Tubus 6,0 → 3. Endotrachealtubus 6,0 (nur bis zum Verschwinden des Cuffs einführen, Cuffdruck 20–30 cmH2O).",
+          "tag": "Atemweg · Tracheostoma"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-04-pinupdocs-airway",
+      "order": 3,
+      "kind": "deep_dive",
+      "title": "Physiologisch & psychologisch schwieriger Atemweg",
+      "subtitle": "Pin-Up Docs Folge 93: Präoxygenierung (PREOXI), Oberkörperhochlagerung & Peri-Intubations-Stillstand",
+      "estimated_minutes": 2,
+      "specialties": ["Atemweg & Beatmung", "Intensivstation", "Schockraum"],
+      "why_curated": "Kombiniert einen Live-Vortrag (Fürther Anästhesie-Intensiv-Repetitorium) mit aktuellen Schlüsselstudien zu peri-intubatorischem Herzstillstand, NIV-Präoxygenierung und Human Factors.",
+      "core_summary": "Die September-Hauptfolge 93 der Pin-Up Docs bündelt zentrale Evidenz für den physiologisch und psychologisch schwierigen Atemweg. Die referenzierten Schlüsselpublikationen der Shownotes unterstreichen vier konkrete Stellschrauben gegen den peri-intubatorischen Kreislaufstillstand (Yang et al. 2024; Marin et al. 2019): (1) Nicht-invasive Beatmung (NIV) zur Präoxygenierung schlägt die Sauerstoffmaske bei kritisch Kranken (PREOXI-Studie, Gibbs et al. NEJM 2024), (2) High-Flow-Nasenkanüle (HFNC) zur apnoischen Oxygenierung auf ITS (Jhou et al. 2020), (3) Oberkörperhochlagerung („Head-Elevated Positioning“) reduziert Komplikationen bei Notfallintubationen (Khandelwal et al. 2016) und (4) mentale Stresssteuerung im Team (Peak Performance / AWMF S1-Leitlinie Atemwegsmanagement 001-028). Im Journalclub wird zudem eine neue Ultraschall-Studie (Resuscitation Sept. 2026) zur individuellen Bestimmung des optimalen CPR-Druckpunkts besprochen.",
+      "key_numbers": [
+        "PREOXI-Studie (Gibbs et al., NEJM 2024): NIV vs. Sauerstoffmaske zur Präoxygenierung bei Notfallintubation",
+        "Yang et al. (Biomed J 2024) & Marin et al. (2019): Systematische Risikofaktoren für Peri-Intubation Cardiac Arrest",
+        "Khandelwal et al. (Anesth Analg 2016): Head-Elevated Positioning senkt Intubationskomplikationen auf Station & ITS",
+        "Journalclub-Highlight: Martinez et al. (Resuscitation Sept. 2026) – Ultraschall zur Identifikation der idealen CPR-Kompressionszone"
+      ],
+      "red_flags": [
+        "Transparenz-Hinweis: Ausgewertet wurden die vollständigen Shownotes und verlinkten Primärstudien-Referenzen (das 196k-Zeichen-Audio-Transkript war im Altsystem nach 25k Zeichen abgeschnitten).",
+        "Flache Rückenlage und alleinige Sauerstoffmaske bei kritisch hypoxämischen Patienten vermeiden – NIV & Oberkörperhochlagerung vor Induktion nutzen!"
+      ],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "Shownotes & Primärquellen ausgewertet",
+        "source_type": "Medizinischer Podcast + Literaturliste",
+        "authors": "Pin-Up Docs (Torben, Dana, Paula, Dominik, Henning)",
+        "journal_or_platform": "Pin-Up Docs (Folge 93, Sept. 2026)",
+        "published_date": "September 2026",
+        "url": "https://pin-up-docs.podigee.io/97-hauptfolge-september-2026-folge-93",
+        "audit_note": "Komplette Podcast-Shownotes inkl. aller verlinkten Primärstudien (PREOXI NEJM 2024, Yang 2024, Khandelwal 2016, AWMF 001-028, Resuscitation 2026) ausgewertet; Volltranskript unvollständig gekürzt."
+      },
+      "dogma_flips": [
+        {
+          "title": "Präoxygenierung mit Standard-Sauerstoffmaske",
+          "old_dogma": "Bei Notfallintubation kritisch kranker Patienten reicht eine Reservoirmaske mit 15 l/min Sauerstoff zur Präoxygenierung.",
+          "new_evidence": "Die PREOXI-Studie (NEJM 2024) belegt Vorteile der nicht-invasiven Beatmung (NIV) zur Präoxygenierung, kombiniert mit Oberkörperhochlagerung.",
+          "evidence_detail": "Ergänzt durch apnoische Oxygenierung (HFNC) zur Verhinderung kritischer Entsättigungen und peri-intubatorischer Stillstände."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "dosing_cards",
+        "title": "Evidenz-Bausteine vor der Notfallintubation",
+        "subtitle": "Aus den Shownotes der Pin-Up Docs Folge 93",
+        "dosing_cards": [
+          {
+            "name": "NIV-Präoxygenierung (PREOXI)",
+            "dose": "3–5 min vor Induktion",
+            "indication": "Kritisch kranke Patienten vor Notfallintubation",
+            "mechanism_or_note": "PEEP rekrutiert Alveolen und vergrößert die Sauerstoffreserve (Gibbs et al., NEJM 2024).",
+            "cave": "Bei Aspirationsrisiko Druckbegrenzung & Absaugbereitschaft beachten."
+          },
+          {
+            "name": "Head-Elevated Positioning",
+            "dose": "Oberkörper 20–30° erhöht",
+            "indication": "Notfallintubation auf ITS & Notaufnahme",
+            "mechanism_or_note": "Verbessert FRC, Präoxygenierung und Laryngoskopie-Sicht (Khandelwal et al., 2016).",
+            "cave": "Ohr-zu-Sternum-Achse (Ramping) bei Adipositas sauber unterpolstern."
+          },
+          {
+            "name": "HFNC Apnoische Oxygenierung",
+            "dose": "High-Flow nasal während Apnoe",
+            "indication": "Kritisch kranke ITS-Patienten",
+            "mechanism_or_note": "Verlängert die sichere Apnoezeit während der Laryngoskopie (Jhou et al., 2020).",
+            "cave": "Funktioniert nur bei offenem Atemweg (Esmarch-Handgriff/Masken-Übergang)."
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Vor jeder Notfallintubation nicht nur Anatomie, sondern physiologische Reserven (Hypoxämie, Hypotonie, Risiko für Peri-Intubations-Stillstand) aktiv optimieren.",
+          "Bei hoher psychischer Anspannung im Team kurzes, lautes „Shared Mental Model“ (Plan A/B/C) vor der Induktion aussprechen."
+        ],
+        "nursing": [
+          "NIV-Maske / HFNC-System und Oberkörperhochlagerung (inkl. Ramping-Kissen) standardmäßig in die Intubationsvorbereitung integrieren.",
+          "Kreislauf-Backup (laufende Infusion/Vasopressor) vor Medikamentengabe verifizieren."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1004-4",
+          "front": "Welche Präoxygenierungs-Methode verglich die PREOXI-Studie (NEJM 2024) bei Notfallintubationen kritisch Kranker?",
+          "back": "Nicht-invasive Beatmung (NIV) vs. Sauerstoffmaske – mit klarem Stellenwert für NIV (plus Oberkörperhochlagerung) zur Vermeidung kritischer Hypoxämien.",
+          "tag": "Atemweg · PREOXI"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-04-ref-bayern",
+      "order": 4,
+      "kind": "ticker",
+      "title": "Rettungseinsatzfahrzeug (REF) in Bayern – Patientensteuerung",
+      "subtitle": "Konzeptpapier in Notfall + Rettungsmedizin (Open Access, 25.09.2026)",
+      "estimated_minutes": 1,
+      "specialties": ["Präklinik", "Schockraum"],
+      "why_curated": "Aktueller Open-Access-Beitrag zur Entlastung von Rettungsdienst und Notaufnahmen durch Single-Responder-Einheiten an der Schnittstelle zur ambulanten Versorgung.",
+      "core_summary": "Der Open-Access-Artikel („A single responder unit performing patient referral at the watershed between community and emergency medicine“) diskutiert das Konzept des Rettungseinsatzfahrzeugs (REF) zur strukturierten Patientensteuerung zwischen Rettungsdienst und ambulanter Versorgung.",
+      "key_numbers": ["DOI: 10.1007/s10049-026-01813-7 (veröffentlicht 25.09.2026, Open Access)"],
+      "red_flags": [],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "Nur Titel & Metadaten (Open Access)",
+        "source_type": "Konzeptpapier (Notfall + Rettungsmedizin)",
+        "authors": "Springer Nature / Notfall + Rettungsmedizin",
+        "journal_or_platform": "Notfall + Rettungsmedizin",
+        "published_date": "25.09.2026",
+        "doi": "10.1007/s10049-026-01813-7",
+        "url": "https://link.springer.com/article/10.1007/s10049-026-01813-7",
+        "audit_note": "Transparenz-Hinweis: Im früheren Scraper wurden nur 497 Zeichen Metadaten erfasst – daher keine ungesicherten Prozentwerte aufgeführt. Direktlink öffnet das Open-Access-PDF."
+      }
+    },
+    {
+      "id": "2026-10-04-heparin-stemi",
+      "order": 5,
+      "kind": "ticker",
+      "title": "Heparin bei ACS / STEMI – Wie belastbar ist die Evidenz? (First10EM)",
+      "subtitle": "Kritischer Blick auf präklinisches Heparin bei undifferenziertem Brustschmerz",
+      "estimated_minutes": 1,
+      "specialties": ["Kardiologie", "Präklinik", "Schockraum"],
+      "why_curated": "Notfallguru hebt hervor: Die Evidenz für Heparin bei ACS ist erstaunlich dünn – und keinesfalls sollte jeder undifferenzierte Brustschmerz reflexartig Heparin erhalten.",
+      "core_summary": "First10EM analysiert die randomisierte Evidenz zu Heparin beim STEMI. Kernimpuls aus der Notfallguru-Empfehlung: Nicht jeder undifferenzierte Brustschmerz rechtfertigt eine reflexartige Antikoagulation. Hinweis zur Transparenz: Der Blog blockierte einfache automatische Zugriffe (HTTP 403) – unsere neue Pipeline umgeht solche Bot-Sperren künftig per Browser-Fallback; hier werden bewusst keine ungeprüften Studienzahlen ergänzt.",
+      "key_numbers": [],
+      "red_flags": [
+        "Bei undifferenziertem Thoraxschmerz vor jeder Antikoagulation kritische Differenzialdiagnosen (insb. Aortendissektion) im Blick behalten!"
+      ],
+      "source": {
+        "status": "blocked",
+        "status_label": "Abruf blockiert (HTTP 403 · Direktlink)",
+        "source_type": "FOAMed Blog-Analyse",
+        "authors": "Justin Morgenstern (First10EM)",
+        "journal_or_platform": "First10EM",
+        "published_date": "2026",
+        "url": "https://first10em.com/an-rct-of-heparin-in-stemi/",
+        "audit_note": "Anti-Halluzinations-Sperre aktiv: First10EM lieferte im Altsystem HTTP 403 (Cloudflare). Keine erfundenen Zahlen – bitte Originalartikel direkt öffnen."
+      }
+    },
+    {
+      "id": "2026-10-04-adenosin-acep",
+      "order": 6,
+      "kind": "ticker",
+      "title": "Optimale Adenosin-Dosierung bei SVT (ACEP Now)",
+      "subtitle": "Studien & Fallberichte zwischen 3 mg und 36 mg",
+      "estimated_minutes": 1,
+      "specialties": ["Kardiologie", "Schockraum"],
+      "why_curated": "Notfallguru weist auf teils erstaunliche Dosierungs-Spannbreiten (3 bis 36 mg) in Studien und Fallberichten zur SVT-Therapie bei Erwachsenen hin.",
+      "core_summary": "Der Fachartikel in ACEP Now („Optimizing Adenosine Dosing for Adult Patients With Supraventricular Tachycardia“) gibt einen Überblick über Studien und Fallberichte zur optimalen Adenosin-Dosierung bei Erwachsenen mit SVT. Aufgrund einer Verlagsschranke (Wiley) lag im alten Datenbestand kein Volltext vor – daher verweist die Karte transparent direkt auf den Originalartikel.",
+      "key_numbers": ["Diskutierte Spannbreite laut Notfallguru-Teaser: 3 mg bis 36 mg"],
+      "red_flags": [],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "Eingeschränkt erfasst (Verlagsschranke)",
+        "source_type": "Klinischer Übersichtsartikel",
+        "authors": "ACEP Now",
+        "journal_or_platform": "ACEP Now / Wiley",
+        "published_date": "2026",
+        "url": "https://www.acepnow.com/article/optimizing-adenosine-dosing-for-adult-patients-with-supraventricular-tachycardia/",
+        "audit_note": "Transparenz-Hinweis: Nur Titel & Verlags-Header (381 Zeichen) erfasst – keine ungeprüften Detaildosierungen hinzuerfunden."
+      }
+    },
+    {
+      "id": "2026-10-04-ticker-videos-events",
+      "order": 7,
+      "kind": "ticker",
+      "title": "Videos, Webinare & Kongresse (Meningitis, ProHacks, Performance under Pressure)",
+      "subtitle": "NeverLoseTheWire, EM Cases, FOAM-Live (Simon Langer), EKG-Blog #548 & Forum Aachen",
+      "estimated_minutes": 1,
+      "specialties": ["Didaktik & Fortbildung", "Neurologie & Infektiologie", "Kardiologie"],
+      "why_curated": "Kompakter Wochenüberblick über praxisnahe Video-Tutorials, Stressresilienz-Fortbildungen und regionale Notfall-Kongresse.",
+      "core_summary": "• NeverLoseTheWire (YouTube): „Bakterielle Meningitis: Erst CT, Lumbalpunktion oder sofort Antibiotika?“ • EM Cases: Neue ProHacks-Videoserie für Notfallprozeduren • FOAM-Live Webinar (15.10.2026, Simon Langer): „Performance under Pressure“ zu CRM, Stressresistenz und taktischem Vorgehen • ECG Blog #548 („More than One Family?“): Komplexer EKG-Rhythmus • Fortbildung: Digitales Forum Notfallmedizin Aachen (Polytrauma, Hitzeschock u. a.).",
+      "key_numbers": ["FOAM-Live Webinar: 15.10.2026 · 18:00–20:15 Uhr (Simon Langer)"],
+      "red_flags": [],
+      "source": {
+        "status": "ticker",
+        "status_label": "Praxis-Ticker · Videos & Termine",
+        "source_type": "Videoserie, YouTube & Webinare",
+        "authors": "NeverLoseTheWire, EM Cases, FOAM-Live, Forum Aachen",
+        "journal_or_platform": "YouTube / EM Cases / FOAM-Live",
+        "published_date": "Oktober 2026",
+        "url": "https://www.youtube.com/watch?v=11Y3WaWUKv0",
+        "secondary_url": "https://emergencymedicinecases.com/videos/prohacks-procedural-videos/",
+        "audit_note": "Sonderformate (Video/Termine) kompakt gebündelt; Webinar-Text von FOAM-Live verifiziert."
+      }
+    }
+  ]
+}

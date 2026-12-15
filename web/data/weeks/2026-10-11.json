@@ -1,0 +1,682 @@
+{
+  "week_id": "2026-10-11",
+  "display_date": "11. Oktober 2026",
+  "title": "GuruWoche vom 11.10.2026",
+  "guruwoche_url": "https://www.notfallguru.de/blog/guruwoche-2026-10-11",
+  "generated_at": "2026-11-26T14:25:00",
+  "executive_brief": "Fünf evidenzstarke Paradigmenwechsel für Schockraum & ITS: frühe periphere Vasopressoren bei hypotonen Kindern, ernüchternde DGU-Registerdaten zur Routine-HWS-Immobilisation (n = 31.055), die neue IPD-Meta-Analyse zu IV vs. IO beim Herzstillstand (n = 7.561), die DeGPT-S2k-Leitlinie zur akuten psychosozialen Belastung sowie Notfallmedizin bei zivilen Unruhen.",
+  "audio_url": null,
+  "topics": [
+    {
+      "id": "2026-10-11-peds-hypotension",
+      "order": 1,
+      "kind": "deep_dive",
+      "title": "Arterielle Hypotension bei kritisch kranken Kindern",
+      "subtitle": "Alters-MAP-Ziele, Fluid Overload vermeiden & Vasopressoren früh peripher starten",
+      "estimated_minutes": 3,
+      "specialties": ["Pädiatrie", "Intensivstation", "Schockraum"],
+      "why_curated": "Arterielle Hypotension beim Kind ist kein Frühzeichen, sondern ein spätes Alarmsignal für einen dekompensierten Schock – zugleich zeigt das Review wichtige Kurskorrekturen bei Flüssigkeit, POCUS und peripheren Vasopressoren.",
+      "core_summary": "Das State-of-the-Art Review fasst Definition, Pathophysiologie und pragmatisches Management der pädiatrischen Hypotension zusammen. Da Kinder über Tachykardie und Vasokonstriktion lange kompensieren, hat eine manifeste Hypotension eine hohe Spezifität (aber geringe Sensitivität) für schwere Organdysfunktion und gilt bis zum Beweis des Gegenteils als dekompensierter Schock. Die Autoren empfehlen altersspezifische MAP-Zielwerte (10.–20. Perzentile), balancierte Kristalloide statt NaCl 0,9 %, strikte Vermeidung von Fluid Overload, frühen kardialen POCUS zur Schockdifferenzierung sowie den unverzüglichen peripheren oder intraossären Start von Noradrenalin bzw. Adrenalin ohne Warten auf einen ZVK.",
+      "key_numbers": [
+        "MAP-Formel (5. Perzentile): 1,5 × Alter [Jahre] + 40 mmHg; klinisches Ziel: 10.–20. Perzentile (s. Alters-Wähler)",
+        "Noradrenalin (First-Line distributiver/septischer Schock): 0,02–0,1 µg/kg/min (Titration bis 2,0 µg/kg/min)",
+        "Adrenalin: 0,02–0,1 µg/kg/min (β1/β2 inotrop) bzw. > 0,1–2,0 µg/kg/min (α1 + β1 vasokonstriktiv)",
+        "Milrinon: 0,25–0,75 µg/kg/min (Cave: Akkumulation & Vasoplegie bei AKI/CRRT)",
+        "Vasopressin (Second-Line): 0,0001–0,003 U/kg/min; Refraktär-Schwelle Erwachsene/SOAP II: NA > 0,19–0,2 µg/kg/min"
+      ],
+      "red_flags": [
+        "Volumenbolus beim unerkannten kardiogenen Schock (Myokarditis, Vitium) führt akut ins Lungenödem – frühzeitig kardialen POCUS einsetzen!",
+        "Unphysiologisches NaCl 0,9 % steigert das Risiko für Hyperchlorämie und akutes Nierenversagen (AKI) gegenüber balancierten Kristalloiden.",
+        "Keine Verzögerung der Vasopressor-Therapie bis zur ZVK-Anlage – kurzzeitige periphere/i.o.-Gabe von Noradrenalin & Adrenalin ist sicher."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Volltext & Tabellen ausgewertet",
+        "source_type": "Open-Access Narrative Review",
+        "authors": "Hendryk Schneider et al.",
+        "journal_or_platform": "Frontiers in Pediatrics",
+        "published_date": "2026",
+        "doi": "10.3389/fped.2026.1845899",
+        "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1845899/full",
+        "secondary_url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1845899/pdf",
+        "audit_note": "Open-Access-Volltext (123.866 Zeichen) inkl. Tabelle 1 (MAP-Zielwerte), Schock-Tabelle und Vasoaktiva-Dosierungstabelle vollständig ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Schockraum · Pädiatrie",
+        "scenario": "Ein 4-jähriges Kind mit Fieber und Verdacht auf Sepsis zeigt eine Rekapillarisierungszeit von 4 s, Tachykardie und einen MAP von 48 mmHg (Ziel für 3–6 Jahre: 57–90 mmHg). Es liegt ein sicherer peripherer Venenzugang. Nach vorsichtiger balancierter Volumengabe bleibt der MAP bei 49 mmHg.",
+        "question": "Was ist gemäß dem Review der sinnvollste nächste Schritt?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sofort balancierte Boli bis insgesamt 60 ml/kg NaCl 0,9 % geben, bevor Katecholamine erwogen werden",
+            "is_correct": false,
+            "feedback": "Riskant: Zu hohe oder zu schnelle Flüssigkeitsboli fördern nachweislich Fluid Overload (höhere Mortalität, längere Beatmung, Hirnödem/abdominelles Kompartment), und NaCl 0,9 % erhöht das AKI-Risiko."
+          },
+          {
+            "id": "b",
+            "label": "Noradrenalin sofort über den sicheren peripheren Zugang starten und parallel kardialen POCUS durchführen",
+            "is_correct": true,
+            "feedback": "Richtig! Das Review betont: Noradrenalin (0,02–0,1 µg/kg/min) zeigt beim fluid-refraktären septischen Schock die geringste Mortalität und darf sicher peripher (oder i.o.) gestartet werden, während POCUS einen kardiogenen/obstruktiven Schock ausschließt."
+          },
+          {
+            "id": "c",
+            "label": "Erst in Ruhe einen ZVK unter Sonographie legen und mit Vasopressoren warten, bis der ZVK verifiziert ist",
+            "is_correct": false,
+            "feedback": "Veraltetes Dogma: Das Warten auf einen ZVK verzögert die Organperfusion gefährlich. Kurzzeitige periphere/i.o.-Gabe von Noradrenalin oder Adrenalin ist laut Meta-Analysen sicher und wirksam."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "ZVK-Zwang für Vasopressoren",
+          "old_dogma": "Noradrenalin und Adrenalin dürfen bei Kindern erst nach gesicherter ZVK-Anlage gestartet werden.",
+          "new_evidence": "Frühe periphere oder intraossäre Gabe von Noradrenalin/Adrenalin ist kurzzeitig sicher und verhindert gefährliche Hypoperfusions-Verzögerungen.",
+          "evidence_detail": "Zentralvenöser Zugang wird explizit NICHT für die initiale Schockstabilisierung empfohlen, sofern nicht bereits vorhanden."
+        },
+        {
+          "title": "Aggressive Volumen-Resuscitation",
+          "old_dogma": "Bei pädiatrischer Hypotension wiederholt großzügig NaCl 0,9 %-Boli infundieren, bis der Blutdruck steigt.",
+          "new_evidence": "Balancierte Kristalloide bevorzugen und engmaschig gegen Fluid Overload abwägen – früh auf Vasopressoren und POCUS wechseln.",
+          "evidence_detail": "Balancierte Lösungen senken Hyperchlorämie- und AKI-Risiko; höhere Flüssigkeitsvolumina verschlechtern Outcome bei Sepsis und Hirnödem."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "selector",
+        "title": "Interaktiver MAP-Zielwert-Wähler nach Alter",
+        "subtitle": "Tabelle 1 aus Schneider et al. (Frontiers in Pediatrics 2026) – Orientierung an der 10.–20. Perzentile",
+        "selector_options": [
+          {
+            "id": "neonate-7",
+            "label": "Reifes Neugeborenes (≤ 7 Tage)",
+            "badge": "MAP 40–70 mmHg",
+            "sublabel": "Früh-Neonatalperiode",
+            "explanation": "Pragmatischer Zielkorridor basierend auf altersbezogenen Perzentilen (Roberts et al.). Klinischen Kontext (Perfusion, Laktat, Diurese) stets mitbeurteilen.",
+            "caution": "Nicht-invasive Messung (NIBP) kann bei Schock ungenau sein – bei Instabilität früh invasive Arterie erwägen."
+          },
+          {
+            "id": "newborn-28",
+            "label": "Neugeborenes (8–28 Tage)",
+            "badge": "MAP 45–80 mmHg",
+            "sublabel": "Spät-Neonatalperiode",
+            "explanation": "Übergangsphase des Kreislaufs; bei persistierender Hypotension immer auch duktabhängige Herzfehler (obstruktiver/kardiogener Schock) ausschließen.",
+            "caution": "Vor unkontrolliertem Volumenbolus an Prostaglandin-Indikation bzw. POCUS denken!"
+          },
+          {
+            "id": "infant",
+            "label": "Säugling (2–12 Monate)",
+            "badge": "MAP 50–85 mmHg",
+            "sublabel": "Säuglingsalter",
+            "explanation": "Sicherheitspuffer oberhalb der 10. Perzentile gegen zerebrale und renale Hypoperfusion ohne unnötige Katecholamin-Übertherapie.",
+            "caution": "Beachte: Hypotension ist ein Spätzeichen – Tachykardie und verzögerte Rekapillarisierung treten viel früher auf."
+          },
+          {
+            "id": "toddler",
+            "label": "Kleinkind (13–24 Monate)",
+            "badge": "MAP 55–95 mmHg",
+            "sublabel": "2. Lebensjahr",
+            "explanation": "Bei fluid-refraktärem septischem Schock frühzeitig Noradrenalin (0,02–0,1 µg/kg/min) peripher starten und seriellen POCUS durchführen.",
+            "caution": "Bei Verdacht auf myokardiale Dysfunktion Adrenalin statt reiner Vasokonstriktion erwägen."
+          },
+          {
+            "id": "child-3-6",
+            "label": "Kind (3–6 Jahre)",
+            "badge": "MAP 57–90 mmHg",
+            "sublabel": "Vorschulalter",
+            "explanation": "Zielkorridor 57–90 mmHg; je nach Krankheitsbild individuell anpassen (z. B. 5. Perzentile bei permissiver Sepsis-Strategie vs. ≥ 10. Perzentile nach Reanimation).",
+            "caution": "Auch an nicht-schockbedingte Ursachen denken: Messfehler (Manschettengröße!) oder Übersedierung ausschließen."
+          },
+          {
+            "id": "child-7-12",
+            "label": "Schulkind (7–12 Jahre)",
+            "badge": "MAP 60–90 mmHg",
+            "sublabel": "Schulalter",
+            "explanation": "Annäherung an adulte Zielwerte. Bei steigendem Noradrenalinbedarf (> 0,2 µg/kg/min) früh an Refraktär-Optionen (Hydrocortison, Vasopressin, POCUS-Reevaluation) denken.",
+            "caution": "Dopamin gilt aufgrund höherer Arrhythmie-Rate und schlechterer Datenlage nicht mehr als Standard."
+          },
+          {
+            "id": "teen",
+            "label": "Jugendliche (> 12 Jahre)",
+            "badge": "MAP 65–90 mmHg",
+            "sublabel": "Adoleszenz",
+            "explanation": "Entspricht dem etablierten Erwachsenen-Zielbereich (MAP ≥ 65 mmHg). Steuerung immer integriert mit klinischen Perfusionszeichen und Laktat.",
+            "caution": "Übertherapie mit exzessiv hohen MAP-Zielen erhöht Katecholamin-Nebenwirkungen ohne Überlebensvorteil."
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Hypotension immer zuerst auf Messfehler & Übersedierung prüfen, dann systematisch kardiogenen/obstruktiven Schock per POCUS ausschließen.",
+          "Individuellen Alters-MAP-Korridor (10.–20. Perzentile) festlegen und Noradrenalin (0,02–0,1 µg/kg/min) bei fluid-refraktärem distributivem Schock früh starten.",
+          "Seriellen kardialen POCUS nutzen, um verdeckte myokardiale Dysfunktion oder Hypovolämie früh zu erkennen."
+        ],
+        "nursing": [
+          "Korrekte Blutdruck-Manschettengröße sofort prüfen und bei Instabilität arterielle Messung vorbereiten.",
+          "Balancierte Kristalloide statt NaCl 0,9 % bereithalten; Perfusor-Spritzen (Noradrenalin/Adrenalin) mit klarer gewichtsadaptierter Verdünnung für rasche periphere/i.o.-Gabe vorbereiten.",
+          "Engmaschig klinische Zeichen von Fluid Overload beobachten (Atemarbeit, Rasselgeräusche, Lebergröße, Bilanz) und Zugangsstelle bei peripherer Vasopressor-Gabe regelmäßig inspizieren."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-1",
+          "front": "Welche Vasopressor-Gabe ist beim kindlichen fluid-refraktären septischen Schock 1. Wahl – und braucht man dafür zwingend erst einen ZVK?",
+          "back": "Noradrenalin (0,02–0,1 µg/kg/min) ist mit der niedrigsten Mortalität assoziiert. Es darf und soll sicher peripher-venös oder intraossär gestartet werden – nicht auf einen ZVK warten!",
+          "tag": "Pädiatrie · Schock"
+        },
+        {
+          "id": "fc-1011-2",
+          "front": "Wie lautet der pragmatische MAP-Zielkorridor für ein Kleinkind (13–24 Monate) bzw. ein Kind (3–6 Jahre)?",
+          "back": "13–24 Monate: 55–95 mmHg | 3–6 Jahre: 57–90 mmHg (Orientierung an 10.–20. Perzentile; Jugendliche > 12 J: 65–90 mmHg).",
+          "tag": "Pädiatrie · Zielwerte"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-cspine-dgu",
+      "order": 2,
+      "kind": "deep_dive",
+      "title": "HWS-Immobilisation beim Trauma: Große TraumaRegister DGU®-Studie",
+      "subtitle": "Propensity-Score-Matching bei 31.055 Traumapatienten stellt Routine-Immobilisation infrage",
+      "estimated_minutes": 2,
+      "specialties": ["Trauma", "Präklinik", "Schockraum"],
+      "why_curated": "Bisher eine der größten D/A/CH-Registeranalysen mit sauberem Propensity-Score-Matching zur Frage, ob präklinische HWS-Immobilisation Sterblichkeit oder neurologisches Outcome wirklich verbessert.",
+      "core_summary": "In dieser retrospektiven Multizenter-Analyse des TraumaRegister DGU® (2020–2022, Deutschland/Österreich/Schweiz, n = 31.055 Patienten ≥ 1 Jahr) lag die Prävalenz schwerer HWS-Verletzungen (AIS ≥ 3) bei 3,5 %, während 65,9 % der Patienten präklinisch immobilisiert wurden. Nach exaktem 1:1 Propensity-Score-Matching (n = 16.922) zeigte sich weder bei der Krankenhausmortalität noch beim groben neurologischen Outcome bei Entlassung (Glasgow Outcome Scale) ein klinisch relevanter Vorteil. Selbst in der gematchten Subgruppe mit gesicherter HWS-Verletzung (AIS ≥ 2, n = 1.362) unterschieden sich Mortalität (17,9 % ohne vs. 18,2 % mit Immobilisation; p = 0,888) und gute Erholung (46,2 % vs. 43,4 %; p = 0,626) nicht signifikant. Die Autoren schlussfolgern, dass die Daten keine undifferenzierte Routine-Immobilisation stützen.",
+      "key_numbers": [
+        "Gesamtkohorte TraumaRegister DGU® (2020–2022): n = 31.055; Prävalenz HWS-Verletzung (AIS ≥ 3): 3,5 %",
+        "1:1 Propensity-Matched Gesamtkohorte (n = 16.922): Mortalität 12,0 % mit vs. 13,6 % ohne Immo; kein klinisch bedeutsamer Unterschied im GOS",
+        "Subgruppe bestätigte HWS-Verletzung (AIS ≥ 2, n = 1.362): Mortalität 17,9 % (ohne) vs. 18,2 % (mit), p = 0,888",
+        "Gute Erholung (GOS) bei bestätigter HWS-Verletzung: 46,2 % ohne vs. 43,4 % mit Immo (p = 0,626); vegetativer Zustand 1,8 % vs. 2,7 %"
+      ],
+      "red_flags": [
+        "Wichtige Limitation ehrlich beachten: Im Register war die HWS-Immobilisation nur binär (ja/nein) erfasst – es lässt sich nicht zwischen Zervikalstütze allein vs. Vakuummatratze/Headblocks differenzieren.",
+        "Kein Freifahrtschein zum Weglassen jeglicher Vorsicht bei neurologischen Defiziten – Ziel ist selektive, schonende Bewegungsreduktion statt starrer Routine-Krawatte!"
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Open-Access Volltext ausgewertet",
+        "source_type": "Multizentrische Registerstudie (PSM)",
+        "authors": "David Häske, Björn Hossfeld, Rolf Lefering, Uwe Schweigkofler, Jan-Philipp Stock",
+        "journal_or_platform": "World Journal of Emergency Surgery",
+        "published_date": "2026",
+        "doi": "10.1186/s13017-026-00731-w",
+        "url": "https://link.springer.com/article/10.1186/s13017-026-00731-w",
+        "audit_note": "Open-Access-Volltext (48.337 Zeichen) inkl. exakter Fallzahlen, Propensity-Score-Matching-Ergebnisse und Subgruppenanalyse vollständig ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Präklinik / Schockraum-Übergabe · Trauma",
+        "scenario": "Nach einem Verkehrsunfall wird ein schwerverletzter Patient im Schockraum übergeben. Im anschließenden Debriefing entsteht eine Diskussion: Ein Kollege behauptet, ohne präklinische HWS-Krawatte steige bei HWS-Frakturen das Risiko für Tod oder schlechtes neurologisches Outcome drastisch.",
+        "question": "Was zeigte die aktuelle TraumaRegister DGU®-Studie in der gematchten Subgruppe mit gesicherter HWS-Verletzung (n = 1.362)?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Die Immobilisation halbierte die Mortalität und verdoppelte die Rate guter neurologischer Erholung",
+            "is_correct": false,
+            "feedback": "Nein – genau diesen erwarteten Schutzeffekt konnte die große gematchte Registeranalyse gerade NICHT nachweisen."
+          },
+          {
+            "id": "b",
+            "label": "Weder Mortalität (17,9 % vs. 18,2 %, p = 0,888) noch gutes Outcome im GOS (46,2 % vs. 43,4 %, p = 0,626) unterschieden sich signifikant",
+            "is_correct": true,
+            "feedback": "Exakt! Selbst bei bestätigter HWS-Verletzung (AIS ≥ 2) ergab das 1:1 Propensity-Score-Matching keinen signifikanten Vorteil der präklinischen Immobilisation – das spricht klar gegen eine undifferenzierte Routine-Immobilisation."
+          },
+          {
+            "id": "c",
+            "label": "Alle Patienten ohne HWS-Immobilisation entwickelten ein sekundäres Querschnittssyndrom",
+            "is_correct": false,
+            "feedback": "Falsch: Die GOS-Verteilung bei Entlassung zeigte keinen Nachteil der nicht-immobilisierten Gruppe (gute Erholung sogar numerisch 46,2 % vs. 43,4 %)."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "Routine-HWS-Krawatte schützt das Rückenmark",
+          "old_dogma": "Jeder Traumapatient mit relevantem Unfallmechanismus muss präklinisch standardmäßig starr an der HWS immobilisiert werden.",
+          "new_evidence": "Die große DGU-Registerstudie (n = 31.055) findet keinen messbaren Nutzen für Mortalität oder GOS – selbst bei gesicherter HWS-Verletzung.",
+          "evidence_detail": "Matched Subgruppe AIS ≥ 2 (n = 1.362): Mortalität 17,9 % vs. 18,2 % (p = 0,888); gute Erholung 46,2 % vs. 43,4 % (p = 0,626)."
+        }
+      ],
+      "perspectives": {
+        "physician": [
+          "Indikation zur Immobilisation streng klinisch stellen statt reflexartig nach Unfallmechanismus; bei SHT/Atemwegsproblem Nachteile starrer Zervikalstützen kritisch abwägen.",
+          "Im Schockraum unnötige harte Zervikalstützen frühzeitig strukturiert klinisch oder bildgebend clearen und entfernen."
+        ],
+        "nursing": [
+          "Bei liegender Zervikalstütze im Schockraum auf Druckstellen, Atemwegsbehinderung, Erbrechen/Aspirationsrisiko und Patienten-Agitation achten.",
+          "Für notwendige Bewegungsreduktion bevorzugt schonende Lagerungshilfen (z. B. Vakuummatratze / seitliche Kopffixierung) bereithalten."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-3",
+          "front": "Was ergab die TraumaRegister DGU®-Studie (Häske et al. 2026) zur HWS-Immobilisation bei gesicherter HWS-Verletzung (n = 1.362)?",
+          "back": "Kein signifikanter Unterschied bei Mortalität (17,9 % ohne vs. 18,2 % mit Immo; p = 0,888) oder gutem neurologischem Outcome im GOS (46,2 % vs. 43,4 %; p = 0,626).",
+          "tag": "Trauma · HWS"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-iv-vs-io",
+      "order": 3,
+      "kind": "deep_dive",
+      "title": "IV oder IO zuerst beim Herz-Kreislauf-Stillstand?",
+      "subtitle": "Neue IPD-Meta-Analyse randomisierter Studien (n = 7.561) relativiert alte Beobachtungsdaten",
+      "estimated_minutes": 2,
+      "specialties": ["Schockraum", "Präklinik", "Kardiologie"],
+      "why_curated": "Jahrelang schürten Beobachtungsstudien Zweifel am intraossären Zugang bei der Reanimation. Die neue Individual-Patient-Data-Meta-Analyse randomisierter Studien (März 2026) liefert endlich unverzerrte Vergleichsdaten.",
+      "core_summary": "St. Emlyn's ordnet die neue PRISMA-IPD-Meta-Analyse (Suche März 2026, 2 große RCTs, n = 7.561 Patienten mit präklinischem Herz-Kreislauf-Stillstand) ein. Bisherige Beobachtungsstudien waren stark verzerrt, weil IO häufig erst bei schwierigeren Patienten gewählt wurde. In den randomisierten Individualdaten zeigt sich nun: Zwischen einer IO-first- und einer IV-first-Strategie besteht KEIN signifikanter Unterschied beim 30-Tage-Überleben (OR 1,01; 95%-KI 0,81–1,25; moderate Evidenz) und KEIN Unterschied beim guten neurologischen Outcome (OR 1,08; 95%-KI 0,83–1,41). Nur beim anhaltenden ROSC deutete der Punktschätzer minimal zugunsten von IV (OR 0,90; 95%-KI 0,81–1,01), war jedoch statistisch nicht signifikant. Bayesianische Analysen zeigen eine hohe Wahrscheinlichkeit, dass ein etwaiger Unterschied klein ist.",
+      "key_numbers": [
+        "2 randomisierte klinische Studien (IPD-Meta-Analyse, März 2026): n = 7.561 OHCA-Patienten",
+        "30-Tage-Überleben (IO vs. IV): OR 1,01 (95%-KI 0,81–1,25; moderate Evidenz – kein Unterschied)",
+        "Gutes neurologisches Outcome (30 d / Entlassung): OR 1,08 (95%-KI 0,83–1,41; niedrige Evidenz – kein Unterschied)",
+        "Anhaltender ROSC: OR 0,90 (95%-KI 0,81–1,01; nicht statistisch signifikant)"
+      ],
+      "red_flags": [
+        "Wiederholte frustrane IV-Punktionsversuche lenken das Team von den Kernmaßnahmen ab (hochwertige Thoraxkompressionen & frühe Defibrillation)!",
+        "Nicht blind auf ältere, unverblindete Beobachtungsstudien verlassen – dort verfälschte Selektionsbias die IO-Ergebnisse."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Volltext ausgewertet",
+        "source_type": "FOAMed Journal Club (IPD-Meta-Analyse)",
+        "authors": "St. Emlyn's Editorial Team (Review der PRISMA-IPD-Analyse 2026)",
+        "journal_or_platform": "St. Emlyn's Blog",
+        "published_date": "2026",
+        "url": "https://www.stemlynsblog.org/jc-iv-or-io-first-in-cardiac-arrest-st-emlyns/",
+        "audit_note": "Vollständiger Journal-Club-Artikel (15.740 Zeichen) inkl. aller Odds Ratios, Konfidenzintervalle, GRADE- und Bayesian-Ergebnisse ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Schockraum / Rettungsdienst · Reanimation",
+        "scenario": "Bei einem 64-jährigen Patienten im Herz-Kreislauf-Stillstand scheitert der erste periphere Venenzugang bei stark zentralisiertem Kreislauf. Ein Teammitglied zögert beim IO-Bohrer, da IO angeblich das neurologische Überleben drastisch verschlechtere.",
+        "question": "Was besagt die neue IPD-Meta-Analyse (n = 7.561) aus randomisierten Studien?",
+        "options": [
+          {
+            "id": "a",
+            "label": "IO-first war bei 30-Tage-Überleben (OR 1,01) und gutem neurologischem Outcome (OR 1,08) gleichwertig zu IV-first – bei schwierigen Venen rasch IO nutzen",
+            "is_correct": true,
+            "feedback": "Richtig! Anders als verzerrte Beobachtungsdaten zeigen die randomisierten IPD-Daten keinen Unterschied bei Überleben oder Neurologie. Ein rascher, ablenkungsfreier Zugang zählt mehr als langes Suchen nach Venen."
+          },
+          {
+            "id": "b",
+            "label": "IO-first halbierte das 30-Tage-Überleben, daher mindestens 5 Minuten lang weiter IV versuchen",
+            "is_correct": false,
+            "feedback": "Falsch! Das 30-Tage-Überleben lag bei OR 1,01 (95%-KI 0,81–1,25). Langes Venensuchen bindet Personal und lenkt von Kompressionen und Defibrillation ab."
+          },
+          {
+            "id": "c",
+            "label": "IO-first führte zu signifikant mehr anhaltendem ROSC als IV-first",
+            "is_correct": false,
+            "feedback": "Nicht ganz: Beim anhaltenden ROSC lag der Punktschätzer sogar minimal zugunsten von IV (OR 0,90; 95%-KI 0,81–1,01), allerdings ohne statistische Signifikanz."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„IO bei CPR verschlechtert das Überleben“",
+          "old_dogma": "Beobachtungsstudien suggerierten schlechtere Überlebens- und Neurologie-Raten nach intraossärer Medikamentengabe bei Reanimation.",
+          "new_evidence": "In randomisierten IPD-Daten (n = 7.561) gibt es keinen relevanten Unterschied bei 30-Tage-Überleben oder gutem neurologischem Outcome.",
+          "evidence_detail": "OR 1,01 (30-Tage-Überleben) und OR 1,08 (gute Neurologie); Bayesianische Analyse bestätigt eine hohe Wahrscheinlichkeit für nur minimale Unterschiede."
+        }
+      ],
+      "perspectives": {
+        "physician": [
+          "Kein Dogmatismus bei der Zugangswahl: Bei gut sichtbarer Vene zügig IV, bei schwierigen Venen ohne Zeitverlust und ohne schlechtes Gewissen früh auf IO wechseln.",
+          "Fokus der Teamleitung bleibt auf unterbrechungsfreien Kompressionen, schneller Defibrillation und reversiblen Ursachen."
+        ],
+        "nursing": [
+          "IO-Bohrer + Druckinfusionsbeutel im Reanimations-Setup direkt griffbereit halten, damit ein Wechsel nach frustranem IV-Versuch unter 30 Sekunden gelingt.",
+          "Bei IO-Gabe immer an den kräftigen Kochsalz-Flush denken, damit Medikamente zuverlässig den zentralen Kreislauf erreichen."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-4",
+          "front": "Zeigte die IPD-Meta-Analyse (n = 7.561) randomisierter Studien einen Unterschied zwischen IO-first und IV-first beim OHCA?",
+          "back": "Kein Unterschied beim 30-Tage-Überleben (OR 1,01; KI 0,81–1,25) und gutem neurologischem Outcome (OR 1,08; KI 0,83–1,41). Nachhaltiger ROSC tendenziell minimal pro IV (OR 0,90; n. s.).",
+          "tag": "Reanimation · Zugang"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-psychosozial-s2k",
+      "order": 4,
+      "kind": "deep_dive",
+      "title": "Neue S2k-Leitlinie: Akute psychosoziale Belastung",
+      "subtitle": "Abgrenzung normale Belastungsreaktion vs. Störung & Schutz für Patienten und Einsatzkräfte",
+      "estimated_minutes": 2,
+      "specialties": ["Psychosozial & Team", "Schockraum", "Präklinik"],
+      "why_curated": "Brandneue AWMF-S2k-Leitlinie der DeGPT (veröffentlicht 05.10.2026, gültig bis 2031) – direkt relevant für den Umgang mit Angehörigen, Verletzten und betroffenen Kolleg:innen nach Extremereignissen.",
+      "core_summary": "Die neue S2k-Leitlinie (AWMF 155-002, federführend DeGPT) ordnet akute Reaktionen nach schwerwiegenden, potenziell traumatischen Ereignissen nach ICD-11 und DSM-5-TR ein. Zentral ist die saubere Unterscheidung: Eine akute Belastungsreaktion (ICD-11) mit autonomen Angstzeichen (Tachykardie, Schwitzen), Benommenheit, Verwirrung, Wut, Verzweiflung, Rückzug oder Stupor wird angesichts der Schwere des Ereignisses als normale, vorübergehende Reaktion betrachtet und klingt meist binnen Tagen ab. Eine akute Belastungsstörung (DSM-5-TR) liegt erst bei ≥ 9 Symptomen aus den 5 Kategorien Intrusion, negative Stimmung, Dissoziation, Vermeidung und Erregung vor. Wichtig für das AINS-Team: Auch wiederholte berufliche Konfrontation mit extrem aversiven Details (z. B. Ersthelfer, Schockraumteam) erfüllt explizit das Ereigniskriterium!",
+      "key_numbers": [
+        "AWMF-Register 155-002 (S2k-Leitlinie der DeGPT), gültig 05.10.2026 – 04.10.2031",
+        "Akute Belastungsreaktion (ICD-11): normale, vorübergehende Stressreaktion – klingt typischerweise innerhalb weniger Tage ab",
+        "Akute Belastungsstörung (DSM-5-TR): Ereigniskriterium + ≥ 9 Symptome aus 5 Domänen (Intrusion, neg. Stimmung, Dissoziation, Vermeidung, Erregung)"
+      ],
+      "red_flags": [
+        "Normale akute Schock-/Trauerreaktionen nicht vorschnell pathologisieren – aber auch berufliche Extrembelastungen im eigenen Team ernst nehmen (Peer-Support / PSNV-E)!",
+        "Konfrontation über elektronische Medien erfüllt das DSM-5-TR-Kriterium nur dann, wenn sie berufsbedingt erfolgt."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Leitlinien-Zusammenfassung ausgewertet",
+        "source_type": "AWMF S2k-Leitlinie + FOAMio-Aufbereitung",
+        "authors": "Deutschsprachige Gesellschaft für Psychotraumatologie (DeGPT)",
+        "journal_or_platform": "AWMF 155-002 / FOAMio",
+        "published_date": "05.10.2026",
+        "url": "https://foamio.org/leitlinie-akute-psychosoziale-belastung-nach-schwerwiegenden-ereignissen-der-degpt/",
+        "secondary_url": "https://register.awmf.org/de/leitlinien/detail/155-002",
+        "audit_note": "FOAMio-Volltext (15.698 Zeichen) zur neuen DeGPT-S2k-Leitlinie ausgewertet; direktes AWMF-JS-Register verlinkt."
+      },
+      "clinical_case": {
+        "setting": "Notaufnahme · Angehörigenraum / Team-Nachbesprechung",
+        "scenario": "Zwei Stunden nach einer dramatischen Reanimation zeigt ein Angehöriger Zittern, Tachykardie, Benommenheit und sozialen Rückzug. Gleichzeitig wirkt eine junge Pflegekraft nach dem dritten schweren Kinder-Notfall in diesem Monat innerlich erstarrt.",
+        "question": "Welche Einordnung entspricht der neuen S2k-Leitlinie (ICD-11 / DSM-5-TR)?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Die Symptome des Angehörigen zeigen sofort eine manifeste psychiatrische Störung an, während das Team durch Professionalität das Ereigniskriterium nicht erfüllt",
+            "is_correct": false,
+            "feedback": "Beides stimmt nicht: Kurzfristige autonome und emotionale Reaktionen sind nach ICD-11 eine normale Belastungsreaktion; und wiederholte berufliche Konfrontation mit extremen Ereignissen erfüllt ausdrücklich das DSM-5-TR-Ereigniskriterium."
+          },
+          {
+            "id": "b",
+            "label": "Beim Angehörigen liegt primär eine normale akute Belastungsreaktion (ICD-11) vor; gleichzeitig muss auch die wiederholte berufliche Exposition im Team als relevantes Ereigniskriterium beachtet werden",
+            "is_correct": true,
+            "feedback": "Genau richtig! Nicht pathologisieren, Sicherheit & ruhige Begleitung bieten (PSNV) – und beim eigenen Personal aktiv niedrigschwellige kollegiale Unterstützung (Peer-Support) anbieten."
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Ersthelfer sind immun gegen Traumafolgen“",
+          "old_dogma": "Nur direkt betroffene Patienten oder Angehörige erfüllen das Traumakriterium.",
+          "new_evidence": "Wiederholte oder extreme berufliche Konfrontation mit aversiven Details (z. B. Rettungsdienst, Schockraum, ITS) erfüllt explizit das DSM-5-TR-Ereigniskriterium.",
+          "evidence_detail": "Leitlinie betont systematische Unterscheidung zwischen normaler akuter Belastungsreaktion (ICD-11) und behandlungsbedürftiger Störung."
+        }
+      ],
+      "perspectives": {
+        "physician": [
+          "Akute Belastungsreaktionen (Benommenheit, Rückzug, Wut, Zittern) Angehörigen gegenüber als normale Reaktion auf eine extreme Situation entdramatisieren.",
+          "Nach belastenden Einsätzen aktiv PSNV / Klinikseelsorge bzw. Peer-Support für das Team anstoßen."
+        ],
+        "nursing": [
+          "Reizarmen, geschützten Raum für Angehörige sichern, Grundbedürfnisse (Wasser, Decke, Orientierung, Bezugsperson kontaktieren) abdecken.",
+          "Auf stille Warnsignale bei Kolleg:innen achten (Dissoziation, Rückzug, Übererregung nach belastenden Schichten)."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-5",
+          "front": "Wie grenzt die S2k-Leitlinie (155-002) die akute Belastungsreaktion (ICD-11) von einer psychiatrischen Störung ab?",
+          "back": "Die akute Belastungsreaktion (autonome Angstzeichen, Benommenheit, Rückzug, Wut) gilt angesichts der Schwere des Stressors als normale, vorübergehende Reaktion und klingt meist binnen weniger Tage ab.",
+          "tag": "Psychosozial · S2k"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-civil-unrest",
+      "order": 5,
+      "kind": "deep_dive",
+      "title": "Notfallmedizin bei zivilen Unruhen & Ausschreitungen",
+      "subtitle": "Verletzungsmuster durch Crowd-Control-Waffen, Dekontamination & Klinik-Schutz",
+      "estimated_minutes": 2,
+      "specialties": ["Schockraum", "Trauma", "Präklinik"],
+      "why_curated": "Waffen zur Mengenkontrolle (Reizgas, Gummigeschosse, Taser, Wasserwerfer) erzeugen spezielle Verletzungsmuster, die in Standard-Trauma-Algorithmen oft fehlen – inklusive Risiko der Sekundärkontamination der gesamten ZNA.",
+      "core_summary": "Das Narrative Review in SJTREM (Carenzo et al. 2026) systematisiert Verletzungsmechanismen und Notaufnahme-Vorbereitung bei zivilen Unruhen entlang der 4S (Staffing, Supplies, Space, Systems). Zentrale klinische Differenzierungen: Taser (Conducted Energy Devices) verletzen primär durch Stürze und Sondenpenetration – bei wachen, asymptomatischen Patienten nach kurzer Exposition ist KEIN routinemäßiges EKG-Monitoring erforderlich. Reizstoffe (CS, CN, Pfefferspray/OC) reizen nozizeptive Ionenkanäle und verlaufen meist selbstlimitierend, können aber in geschlossenen Räumen sowie bei Kindern, Älteren und Asthmatikern schwer sein (Dekontamination + Supportivtherapie). Kinetische Projektile (Gummigeschosse) verursachen die höchste Rate bleibender Behinderungen (v. a. Augenverletzungen) – oft täuschend harmlose Hautbefunde trotz schwerer innerer Verletzung!",
+      "key_numbers": [
+        "Vorbereitungs-Säulen (4S): Staffing, Supplies, Space, Systems + chemische Dekontamination & Eigenschutz",
+        "Kinetische Projektile (Gummigeschosse): Hauptursache für bleibende Behinderungen – insb. okuläre Traumata",
+        "Taser (CED): Kein routinemäßiges kardiales Monitoring bei wachen, asymptomatischen Patienten nach kurzer Exposition"
+      ],
+      "red_flags": [
+        "Bei kinetischen Projektilen (Gummigeschossen) niemals vom kleinen Hautbefund täuschen lassen – Bildgebung nach Mechanismus, nicht nach Hautwunde!",
+        "Reizstoff-Patienten (CS/CN/OC) vor Eintritt in die Behandlungsräume dekontaminieren, um Personal und Lüftungssystem vor Sekundärkontamination zu schützen.",
+        "Schwere Bronchospasmen bei Asthmatikern, Säuglingen oder nach Reizgas-Exposition in geschlossenen Räumen antizipieren."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Open-Access Volltext ausgewertet",
+        "source_type": "Open-Access Narrative Review",
+        "authors": "Luca Carenzo, Laura Leuci, Martin Dünser, Fredrik Granholm, Marius Rehn",
+        "journal_or_platform": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+        "published_date": "2026",
+        "doi": "10.1186/s13049-026-01656-8",
+        "url": "https://link.springer.com/article/10.1186/s13049-026-01656-8",
+        "audit_note": "Open-Access-Volltext (76.614 Zeichen) vollständig ausgelesen."
+      },
+      "clinical_case": {
+        "setting": "Zentrale Notaufnahme · Großlage / Demo",
+        "scenario": "Zwei Patienten treffen parallel aus einer Demonstration ein: (1) Ein 28-jähriger, wacher, völlig asymptomatischer Patient nach kurzem Taser-Einsatz ohne Sturzverletzung; (2) ein 22-Jähriger mit kleinem oberflächlichem Hämatom am lateralen Thorax nach Treffer durch ein Gummigeschoss aus kurzer Distanz.",
+        "question": "Welche Einschätzung trifft laut dem SJTREM-Review zu?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Der Taser-Patient braucht zwingend 6 Stunden Monitorüberwachung; der Gummigeschoss-Patient kann bei kleiner Prellmarke sofort entlassen werden",
+            "is_correct": false,
+            "feedback": "Genau verkehrt herum! Taser ohne Symptome/Sturz brauchen kein Routine-Monitoring, während Gummigeschosse häufig okkulte innere Verletzungen hinter harmlosen Hautmarken verbergen."
+          },
+          {
+            "id": "b",
+            "label": "Der wache, asymptomatische Taser-Patient benötigt kein Routine-EKG-Monitoring; der Gummigeschoss-Patient erfordert mechanismusgeleitete Diagnostik auf okkulte innere Verletzungen",
+            "is_correct": true,
+            "feedback": "Richtig! Das Review hebt genau diese beiden Fallen hervor: Kinetische Projektile haben die höchste Rate schwerer/bleibender Schäden trotz kleiner Oberflächenwunde – Diagnostik immer nach Mechanismus!"
+          }
+        ]
+      },
+      "dogma_flips": [
+        {
+          "title": "„Nach Taser-Einsatz immer Monitor-Überwachung“",
+          "old_dogma": "Jeder Patient nach Conducted-Energy-Device-(Taser-)Einsatz muss routinemäßig kardial überwacht werden.",
+          "new_evidence": "Für wache, asymptomatische Patienten nach kurzer Exposition wird routinemäßiges kardiales Monitoring NICHT gestützt – Fokus liegt auf Sturz- und Sondenverletzungen.",
+          "evidence_detail": "Erhöhtes kardiales Risiko besteht primär bei relevanter Komorbidität oder Intoxikation."
+        }
+      ],
+      "interactive_tool": {
+        "kind": "selector",
+        "title": "Wirkstoff- & Verletzungs-Navigator (Crowd Control)",
+        "subtitle": "Wähle den Verletzungsmechanismus für gezielte ZNA-Prioritäten",
+        "selector_options": [
+          {
+            "id": "riot-agents",
+            "label": "Reizstoffe (CS, CN, Pfefferspray/OC)",
+            "badge": "Dekontamination zuerst",
+            "explanation": "Aktivieren nozizeptive Ionenkanäle an Augen, Atemwegen und Haut. Meist selbstlimitierend, aber in geschlossenen Räumen sowie bei Asthma, Kindern und Älteren potenziell schwer.",
+            "caution": "Kleidung im Vorbereich entfernen & spülen – Sekundärkontamination von Personal und ZNA-Lüftung verhindern!"
+          },
+          {
+            "id": "kinetic",
+            "label": "Kinetische Projektile (Gummigeschosse)",
+            "badge": "Hohes Behinderungsrisiko",
+            "explanation": "Verursachen den größten Anteil bleibender Schäden (besonders Augenverletzungen, stumpfes Thorax-/Abdominal-/Schädeltrauma).",
+            "caution": "Oberflächliche Wunden wirken oft täuschend harmlos – Bildgebung & Fachkonsil streng nach Mechanismus!"
+          },
+          {
+            "id": "ced",
+            "label": "Taser / Elektroimpulsgerät (CED)",
+            "badge": "Sturz & Sonden prüfen",
+            "explanation": "Verletzungen entstehen vorwiegend durch den unkontrollierten Sturz während neuromuskulärer Lähmung oder Penetration sensibler Strukturen (Auge, Hals, Genital).",
+            "caution": "Kein Routine-Monitoring bei wachen, asymptomatischen Patienten (Ausnahme: Intoxikation / kardiale Vorerkrankung)."
+          },
+          {
+            "id": "acoustic-water",
+            "label": "Schallkanonen, Wasserwerfer & Pyrotechnik",
+            "badge": "Barotrauma & Verbrennung",
+            "explanation": "Akustische Waffen führen zu Hör-/Barotrauma; Wasserwerfer zu stumpfem Trauma und Hypothermie; Brand-/Pyrosätze zu kombinierten Verbrennungs- und Inhalationstraumata.",
+            "caution": "Frühzeitig HNO-/Augen- und ggf. Verbrennungszentrum-Abklärung sowie Atemwegskontrolle bei Inhalationstrauma."
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Verletzungen immer nach dem spezifischen Mechanismus abklären (insb. bei Gummigeschossen früh großzügig Bildgebung & Ophthalmologie hinzuziehen).",
+          "Bei wachen, asymptomatischen Taser-Patienten Monitorressourcen nicht unnötig blockieren – stattdessen fokussierte Traumaprüfung."
+        ],
+        "nursing": [
+          "Frühzeitig Dekontaminationszone VOR der ZNA aktivieren, persönliche Schutzausrüstung anlegen und kontaminierte Kleidung sicher eintüten.",
+          "Zutrittskontrolle/Sicherheitsteam rechtzeitig einbinden, um Konflikte im Wartebereich und Überlastung (Surge) abzufangen."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-6",
+          "front": "Welche Crowd-Control-Waffe verursacht bei zivilen Unruhen den größten Anteil bleibender Behinderungen – und worin liegt die diagnostische Falle?",
+          "back": "Kinetische Projektile (Gummigeschosse), insb. durch Augenverletzungen. Falle: Oberflächlich kleine Wunden können schwere innere Traumata verbergen → Diagnostik nach Mechanismus!",
+          "tag": "Trauma · Unruhen"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-beatmung-notfallguru",
+      "order": 6,
+      "kind": "deep_dive",
+      "title": "Notfallguru-Kapitel der Woche: Beatmung & DOPES",
+      "subtitle": "Killer erkennen, Idealgewicht beachten & akute Beatmungsprobleme strukturiert lösen",
+      "estimated_minutes": 2,
+      "specialties": ["Atemweg & Beatmung", "Intensivstation", "Schockraum", "Präklinik"],
+      "why_curated": "Beatmung in der Notfallmedizin bewegt sich ständig zwischen simplen Checklisten und hoher physiologischer Komplexität – das Notfallguru-Kapitel bündelt die entscheidenden Sicherheitsanker.",
+      "core_summary": "Das Kapitel fasst Grundlagen, nicht-invasive (NIV), High-Flow (HFNC) und invasive Notfallbeatmung zusammen. Vier zentrale „Killer“ stehen im Fokus: unbemerkte Tubusdislokation/Fehlintubation, Hyperkapnie/CO2-Narkose, unbehandelter Spannungspneumothorax und fulminante Aspiration. Kernregeln für den Alltag: Bei akuter Hypoxie existiert KEINE Kontraindikation zur Sauerstoffgabe; Tidalvolumina werden immer nach Idealgewicht berechnet (bei Adipositas wächst die Lunge nicht mit); Patienten mit nur ~90 % SpO2 trotz > 10 l/min Reservoirmaske stehen kurz vor der akuten Dekompensation.",
+      "key_numbers": [
+        "4 Beatmungs-Killer: Tubusdislokation/Fehlintubation, CO2-Narkose, Spannungspneumothorax, fulminante Aspiration",
+        "Warnzeichen: SpO2 ~90 % trotz > 10 l/min Reservoirmaske → kritisch krank, akute Dekompensation droht!",
+        "Tidalvolumen stets nach Idealgewicht (IBW), niemals nach tatsächlichem Körpergewicht bei Adipositas"
+      ],
+      "red_flags": [
+        "Bei akuter Hypoxie gibt es KEINE Kontraindikation gegen Sauerstoff – auch bei bekannter COPD nicht in der Hypoxie belassen!",
+        "Heimbeatmete Patienten: Eigenes Beatmungsgerät inkl. Strom-/O2-Adapter mitnehmen, Intensivbett voranmelden und Keimstatus (MRSA/MRGN) erheben."
+      ],
+      "source": {
+        "status": "fulltext",
+        "status_label": "Notfallguru-Kapitel ausgewertet",
+        "source_type": "Klinisches Nachschlagewerk (Notfallguru)",
+        "authors": "Notfallguru Redaktion",
+        "journal_or_platform": "Notfallguru.de",
+        "published_date": "17.06.2026",
+        "url": "https://www.notfallguru.de/leitsymptome/skills/beatmung",
+        "audit_note": "Kapitel 'Beatmung' (Killer, Erste Schritte, Tipps, Fokus Präklinik) direkt aus Notfallguru ausgelesen."
+      },
+      "interactive_tool": {
+        "kind": "checklist",
+        "title": "Akutes Beatmungsproblem: DOPES-Sofortcheck",
+        "subtitle": "Bei Sättigungsabfall oder Druckalarm am Respirator systematisch abhaken",
+        "checklist_steps": [
+          {
+            "id": "d",
+            "title": "D – Dislokation prüfen",
+            "detail": "Tubustiefe an Zahnreihe kontrollieren, Kapnographie (etCO2-Kurve!) und beidseitige Auskultation prüfen.",
+            "critical": true
+          },
+          {
+            "id": "o",
+            "title": "O – Obstruktion ausschließen",
+            "detail": "Tubus abgeknickt, Biss, Sekretpfropf oder Filter/HME verstopft? Absaugkatheter vorschieben, ggf. Filter tauschen.",
+            "critical": true
+          },
+          {
+            "id": "p",
+            "title": "P – Pneumothorax / Patient prüfen",
+            "detail": "Einseitiges Atemgeräusch, gestaute Halsvenen, Hypotonie? Lungen-POCUS (Lungengleiten!) → bei Spannungspneu sofort entlasten!",
+            "critical": true
+          },
+          {
+            "id": "e",
+            "title": "E – Equipment testen",
+            "detail": "Beatmungsgerät abkoppeln und manuell mit Beatmungsbeutel + 100 % O2 beatmen – lässt sich der Patient leicht beuteln, liegt der Fehler am Gerät/Schlauch.",
+            "critical": false
+          },
+          {
+            "id": "s",
+            "title": "S – Stomach / Stacking (Überblähung)",
+            "detail": "Auto-PEEP (Air-Trapping bei COPD/Asthma)? Kurz diskonnektieren für vollständige Exspiration, Exspirationszeit verlängern!",
+            "critical": false
+          }
+        ]
+      },
+      "perspectives": {
+        "physician": [
+          "Patienten mit SpO2 ~90 % unter > 10 l/min Reservoirmaske als unmittelbar intubationsgefährdet behandeln – Atemwegsteam & Plan B früh bereitstellen.",
+          "Beatmungsvolumina konsequent nach Körpergröße/Idealgewicht berechnen."
+        ],
+        "nursing": [
+          "Kapnographie (etCO2) bei jeder invasiven Beatmung obligatorisch anschließen und Kurvenverlust sofort laut melden.",
+          "Bei Übernahme heimbeatmeter Patienten Heimgerät, Adapter, Stromkabel und Keimbesiedelungs-Doku (MRSA/MRGN) sichern."
+        ]
+      },
+      "flashcards": [
+        {
+          "id": "fc-1011-7",
+          "front": "Welches klinische Warnzeichen nennt Notfallguru bei Patienten unter > 10 l/min Sauerstoff über Reservoirmaske?",
+          "back": "Erreicht ein Patient darunter gerade noch ~90 % SpO2, ist er hochgradig kritisch krank – eine rasche, unvermittelte respiratorische Dekompensation droht!",
+          "tag": "Beatmung · Red Flag"
+        }
+      ]
+    },
+    {
+      "id": "2026-10-11-ticker-dgiin",
+      "order": 7,
+      "kind": "ticker",
+      "title": "DGIIN-Umfrage: Palliative Versorgungsstrukturen in ZNA & ITS",
+      "subtitle": "Multiprofessionelle Erhebung (10–15 Min.) für Ärzt:innen & Pflegende",
+      "estimated_minutes": 1,
+      "specialties": ["Intensivstation", "Schockraum", "Psychosozial & Team"],
+      "why_curated": "Notfallguru ruft gezielt alle Berufsgruppen zur Teilnahme auf, weil palliative Bedarfe in Notaufnahme und ITS stark wachsen und die Umfrage künftige Versorgungsstrukturen mitgestaltet.",
+      "core_summary": "Das Studienteam der DGIIN (Valery Kitz, Dr. med. Katrin Bangert, Tobias Ochmann König) erfasst bundesweit, welche palliativen Strukturen in Notaufnahmen und auf Intensivstationen bereits etabliert sind, welchen Stellenwert die palliative Mitversorgung im multiprofessionellen Team hat und welcher künftige Bedarf besteht. Fokus liegt auf frühzeitiger Identifikation palliativen Bedarfs in der ZNA sowie regelmäßiger Therapieziel-Überprüfung auf der ITS.",
+      "key_numbers": ["Dauer: ca. 10–15 Minuten", "Kontakt: sektion-ag@DGIIN.de"],
+      "red_flags": [],
+      "source": {
+        "status": "ticker",
+        "status_label": "Praxis-Ticker · Umfrage",
+        "source_type": "Fachgesellschafts-Umfrage (DGIIN)",
+        "authors": "Valery Kitz, Dr. Katrin Bangert, Tobias Ochmann König (DGIIN)",
+        "journal_or_platform": "SurveyMonkey / DGIIN",
+        "published_date": "Oktober 2026",
+        "url": "https://de.surveymonkey.com/r/DM2QY2R",
+        "audit_note": "Umfrage-Einleitungstext direkt ausgelesen; als Sonderformat kompakt eingeordnet."
+      }
+    },
+    {
+      "id": "2026-10-11-ticker-rebelem",
+      "order": 8,
+      "kind": "ticker",
+      "title": "REBEL MIND: The One-Minute Preceptor",
+      "subtitle": "Kurz-Didaktik für hektische Schichten in der Notaufnahme",
+      "estimated_minutes": 1,
+      "specialties": ["Didaktik & Fortbildung", "Schockraum"],
+      "why_curated": "Notfallguru empfiehlt das Konzept gezielt für Umfelder mit hoher Arbeitsbelastung, um jeden Patientenkontakt trotz Zeitdruck als wirksamen Lernmoment zu nutzen.",
+      "core_summary": "Der Beitrag auf REBEL EM stellt das bewährte didaktische Modell „The One-Minute Preceptor“ vor, mit dem klinische Ausbilder:innen in Notaufnahme und Intensivstation in etwa einer Minute strukturiert lehren können, ohne den Schichtbetrieb aufzuhalten.",
+      "key_numbers": [],
+      "red_flags": [],
+      "source": {
+        "status": "abstract_only",
+        "status_label": "Eingeschränkt erfasst (nur Titel/Teaser)",
+        "source_type": "FOAMed Didaktik-Blog",
+        "authors": "REBEL EM",
+        "journal_or_platform": "REBEL EM",
+        "published_date": "2026",
+        "url": "https://rebelem.com/1-min-preceptor/",
+        "audit_note": "Transparenz-Hinweis: Beim damaligen Abruf wurden nur 145 Zeichen (Titel) extrahiert – daher bewusst keine ungeprüften Detailzitate ergänzt. Direktlink zum Original-Artikel nutzen."
+      }
+    },
+    {
+      "id": "2026-10-11-ticker-beatbuddies",
+      "order": 9,
+      "kind": "ticker",
+      "title": "FOAM-Live Webinar & EKG-Fall #549",
+      "subtitle": "BeatBuddies Live (EKG von P bis U) & EKG-Rätsel ohne Brustschmerz",
+      "estimated_minutes": 1,
+      "specialties": ["Kardiologie", "Didaktik & Fortbildung"],
+      "why_curated": "Zwei praxisnahe EKG-Fortbildungsformate: kostenfreies Live-Webinar des Klinikums Saarbrücken (22.10.2026) sowie ein klinischer EKG-Fall mit Palpitationen & Schwindel ohne Thoraxschmerz.",
+      "core_summary": "FOAM-Live e.V. bietet mit den BeatBuddies (Klinikum Saarbrücken) ein kostenloses fallbasiertes EKG-Webinar an (22.10.2026, 18:00–20:15 Uhr). Ergänzend verweist Notfallguru auf ECG Blog #549 („No Chest Pain“ – Patient mit Palpitationen und Schwindel, aber auffälligem EKG). Da EKG-Kurven visuell beurteilt werden müssen, empfiehlt sich der direkte Klick ins Original-EKG.",
+      "key_numbers": ["Webinar-Termin: 22.10.2026, 18:00–20:15 Uhr (kostenfrei via Zoom)"],
+      "red_flags": [],
+      "source": {
+        "status": "ticker",
+        "status_label": "Praxis-Ticker · Fortbildung & EKG-Fall",
+        "source_type": "Webinar & EKG-Fallblog",
+        "authors": "FOAM-Live e.V. / ECG Interpretation Blog",
+        "journal_or_platform": "FOAM-Live & ekgblog.com",
+        "published_date": "Oktober 2026",
+        "url": "https://www.ekgblog.com/2026/10/ecg-blog-549-no-chest-pain-metodo.html",
+        "secondary_url": "https://www.foam-live.de/webinare#webinar-beatbuddies-live-von-p-bis-u-ekg-verstehen-fallbasiert-8",
+        "audit_note": "Webinar-Details aus FOAM-Live verifiziert; EKG-Blog #549 enthält primär visuelle EKG-Streifen (nur Titel ausgelesen) → Original-Link nutzen."
+      }
+    }
+  ]
+}

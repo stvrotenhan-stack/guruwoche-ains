@@ -1,0 +1,14 @@
+.netlify
+.env
+.env.txt
+.venv/
+__pycache__/
+*.pyc
+debug.log
+scratch/
+pipeline/inbox/
+scratch_*.json
+out/
+src/
+main.py
+GuRu_Woche_App.html
