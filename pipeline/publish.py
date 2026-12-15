@@ -52,6 +52,8 @@ def run_git(git_bin: str, *args: str, check: bool = True) -> subprocess.Complete
         [git_bin, *args],
         cwd=str(ROOT_DIR),
         text=True,
+        encoding="utf-8",
+        errors="replace",
         capture_output=True,
         check=check,
     )
